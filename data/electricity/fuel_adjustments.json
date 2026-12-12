@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-16",
+  "publishedAt": "2026-12-17",
   "items": [
     {
       "companyKey": "hepco",
@@ -102,17 +102,17 @@
       "companyKey": "hepco",
       "year": 2022,
       "month": 8,
-      "freeRate": 4.75,
+      "freeRate": 3.66,
       "regulatedRate": 3.66,
-      "publishedAt": "2022-08-01"
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "hepco",
       "year": 2022,
       "month": 9,
-      "freeRate": 6.82,
+      "freeRate": 3.66,
       "regulatedRate": 3.66,
-      "publishedAt": "2022-09-01"
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "hepco",
@@ -184,7 +184,10 @@
       "month": 6,
       "freeRate": -1.64,
       "regulatedRate": -1.64,
-      "publishedAt": "2023-06-01"
+      "splitDate": "2023-06-01",
+      "freeRateBefore": 6.7,
+      "regulatedRateBefore": 3.66,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "hepco",
@@ -710,49 +713,52 @@
       "companyKey": "tohoku_epco",
       "year": 2023,
       "month": 6,
-      "freeRate": -1.87,
-      "regulatedRate": -1.87,
-      "publishedAt": "2023-06-01"
+      "freeRate": -1.88,
+      "regulatedRate": -1.88,
+      "splitDate": "2023-06-01",
+      "freeRateBefore": 9.64,
+      "regulatedRateBefore": 3.47,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tohoku_epco",
       "year": 2023,
       "month": 7,
-      "freeRate": -3.01,
-      "regulatedRate": -3.01,
-      "publishedAt": "2023-07-01"
+      "freeRate": -3.02,
+      "regulatedRate": -3.02,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tohoku_epco",
       "year": 2023,
       "month": 8,
-      "freeRate": -4.31,
-      "regulatedRate": -4.31,
-      "publishedAt": "2023-08-01"
+      "freeRate": -4.32,
+      "regulatedRate": -4.32,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tohoku_epco",
       "year": 2023,
       "month": 9,
-      "freeRate": -5.46,
-      "regulatedRate": -5.46,
-      "publishedAt": "2023-09-01"
+      "freeRate": -5.47,
+      "regulatedRate": -5.47,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tohoku_epco",
       "year": 2023,
       "month": 10,
-      "freeRate": -6.11,
-      "regulatedRate": -6.11,
-      "publishedAt": "2023-10-01"
+      "freeRate": -6.12,
+      "regulatedRate": -6.12,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tohoku_epco",
       "year": 2023,
       "month": 11,
-      "freeRate": -6.46,
-      "regulatedRate": -6.46,
-      "publishedAt": "2023-11-01"
+      "freeRate": -6.47,
+      "regulatedRate": -6.47,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tohoku_epco",
@@ -774,17 +780,17 @@
       "companyKey": "tohoku_epco",
       "year": 2024,
       "month": 2,
-      "freeRate": -6.68,
-      "regulatedRate": -6.68,
-      "publishedAt": "2024-02-01"
+      "freeRate": -6.67,
+      "regulatedRate": -6.67,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tohoku_epco",
       "year": 2024,
       "month": 3,
-      "freeRate": -6.5,
-      "regulatedRate": -6.5,
-      "publishedAt": "2024-03-01"
+      "freeRate": -6.49,
+      "regulatedRate": -6.49,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tohoku_epco",
@@ -846,9 +852,9 @@
       "companyKey": "tohoku_epco",
       "year": 2024,
       "month": 11,
-      "freeRate": -7.03,
-      "regulatedRate": -7.03,
-      "publishedAt": "2024-11-01"
+      "freeRate": -7.02,
+      "regulatedRate": -7.02,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tohoku_epco",
@@ -878,9 +884,9 @@
       "companyKey": "tohoku_epco",
       "year": 2025,
       "month": 3,
-      "freeRate": -7.27,
-      "regulatedRate": -7.27,
-      "publishedAt": "2025-03-01"
+      "freeRate": -7.28,
+      "regulatedRate": -7.28,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tohoku_epco",
@@ -1240,15 +1246,19 @@
       "month": 6,
       "freeRate": 7.91,
       "regulatedRate": -1.78,
-      "publishedAt": "2023-06-01"
+      "splitDate": "2023-06-01",
+      "regulatedRateBefore": 5.13,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tepco",
       "year": 2023,
       "month": 7,
-      "freeRate": 6.54,
+      "freeRate": -2.95,
       "regulatedRate": -2.95,
-      "publishedAt": "2023-07-01"
+      "splitDate": "2023-07-01",
+      "freeRateBefore": 6.54,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tepco",
@@ -1326,9 +1336,9 @@
       "companyKey": "tepco",
       "year": 2024,
       "month": 5,
-      "freeRate": -5.63,
-      "regulatedRate": -5.63,
-      "publishedAt": "2024-05-01"
+      "freeRate": -5.64,
+      "regulatedRate": -5.64,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "tepco",
@@ -2280,15 +2290,17 @@
       "month": 4,
       "freeRate": 0.07,
       "regulatedRate": 1.77,
-      "publishedAt": "2023-04-01"
+      "splitDate": "2023-04-01",
+      "freeRateBefore": 9.34,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "rikuden",
       "year": 2023,
       "month": 5,
-      "freeRate": 0.87,
+      "freeRate": -0.87,
       "regulatedRate": 1.77,
-      "publishedAt": "2023-05-01"
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "rikuden",
@@ -2296,7 +2308,9 @@
       "month": 6,
       "freeRate": -1.66,
       "regulatedRate": -1.53,
-      "publishedAt": "2023-06-01"
+      "splitDate": "2023-06-01",
+      "regulatedRateBefore": 1.77,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "rikuden",
@@ -2478,9 +2492,9 @@
       "companyKey": "rikuden",
       "year": 2025,
       "month": 5,
-      "freeRate": -6.67,
-      "regulatedRate": -6.67,
-      "publishedAt": "2025-05-01"
+      "freeRate": -6.77,
+      "regulatedRate": -6.77,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "rikuden",
@@ -2702,9 +2716,9 @@
       "companyKey": "kepco",
       "year": 2022,
       "month": 3,
-      "freeRate": 2.24,
+      "freeRate": 2.72,
       "regulatedRate": 2.24,
-      "publishedAt": "2022-03-01"
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kepco",
@@ -3055,8 +3069,8 @@
       "year": 2025,
       "month": 11,
       "freeRate": 2.62,
-      "regulatedRate": 2.62,
-      "publishedAt": "2025-11-01"
+      "regulatedRate": 2.24,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kepco",
@@ -3336,7 +3350,9 @@
       "month": 4,
       "freeRate": 0.0,
       "regulatedRate": 3.19,
-      "publishedAt": "2023-04-01"
+      "splitDate": "2023-04-01",
+      "freeRateBefore": 13.77,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "energia",
@@ -3350,49 +3366,51 @@
       "companyKey": "energia",
       "year": 2023,
       "month": 6,
-      "freeRate": -1.97,
-      "regulatedRate": -1.97,
-      "publishedAt": "2023-06-01"
+      "freeRate": -1.98,
+      "regulatedRate": -1.98,
+      "splitDate": "2023-06-01",
+      "regulatedRateBefore": 3.19,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "energia",
       "year": 2023,
       "month": 7,
-      "freeRate": -3.03,
-      "regulatedRate": -3.03,
-      "publishedAt": "2023-07-01"
+      "freeRate": -3.04,
+      "regulatedRate": -3.04,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "energia",
       "year": 2023,
       "month": 8,
-      "freeRate": -4.39,
-      "regulatedRate": -4.39,
-      "publishedAt": "2023-08-01"
+      "freeRate": -4.4,
+      "regulatedRate": -4.4,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "energia",
       "year": 2023,
       "month": 9,
-      "freeRate": -5.7,
-      "regulatedRate": -5.7,
-      "publishedAt": "2023-09-01"
+      "freeRate": -5.71,
+      "regulatedRate": -5.71,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "energia",
       "year": 2023,
       "month": 10,
-      "freeRate": -6.57,
-      "regulatedRate": -6.57,
-      "publishedAt": "2023-10-01"
+      "freeRate": -6.58,
+      "regulatedRate": -6.58,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "energia",
       "year": 2023,
       "month": 11,
-      "freeRate": -7.06,
-      "regulatedRate": -7.06,
-      "publishedAt": "2023-11-01"
+      "freeRate": -7.07,
+      "regulatedRate": -7.07,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "energia",
@@ -3414,17 +3432,17 @@
       "companyKey": "energia",
       "year": 2024,
       "month": 2,
-      "freeRate": -7.48,
-      "regulatedRate": -7.48,
-      "publishedAt": "2024-02-01"
+      "freeRate": -7.47,
+      "regulatedRate": -7.47,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "energia",
       "year": 2024,
       "month": 3,
-      "freeRate": -7.5,
-      "regulatedRate": -7.5,
-      "publishedAt": "2024-03-01"
+      "freeRate": -7.49,
+      "regulatedRate": -7.49,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "energia",
@@ -3518,9 +3536,9 @@
       "companyKey": "energia",
       "year": 2025,
       "month": 3,
-      "freeRate": -8.52,
-      "regulatedRate": -8.52,
-      "publishedAt": "2025-03-01"
+      "freeRate": -8.53,
+      "regulatedRate": -8.53,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "energia",
@@ -3822,49 +3840,55 @@
       "companyKey": "yonden",
       "year": 2022,
       "month": 11,
-      "freeRate": 10.47,
+      "freeRate": 2.55,
       "regulatedRate": 2.55,
-      "publishedAt": "2022-11-01"
+      "uncappedFreeRate": 10.47,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "yonden",
       "year": 2022,
       "month": 12,
-      "freeRate": 11.21,
+      "freeRate": 2.55,
       "regulatedRate": 2.55,
-      "publishedAt": "2022-12-01"
+      "uncappedFreeRate": 11.21,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "yonden",
       "year": 2023,
       "month": 1,
-      "freeRate": 11.6,
+      "freeRate": 2.55,
       "regulatedRate": 2.55,
-      "publishedAt": "2023-01-01"
+      "uncappedFreeRate": 11.6,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "yonden",
       "year": 2023,
       "month": 2,
-      "freeRate": 12.15,
+      "freeRate": 2.55,
       "regulatedRate": 2.55,
-      "publishedAt": "2023-02-01"
+      "uncappedFreeRate": 12.15,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "yonden",
       "year": 2023,
       "month": 3,
-      "freeRate": 11.74,
+      "freeRate": 2.55,
       "regulatedRate": 2.55,
-      "publishedAt": "2023-03-01"
+      "uncappedFreeRate": 11.74,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "yonden",
       "year": 2023,
       "month": 4,
-      "freeRate": 10.76,
+      "freeRate": 2.55,
       "regulatedRate": 2.55,
-      "publishedAt": "2023-04-01"
+      "uncappedFreeRate": 10.76,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "yonden",
@@ -3880,7 +3904,9 @@
       "month": 6,
       "freeRate": 8.9,
       "regulatedRate": -1.43,
-      "publishedAt": "2023-06-01"
+      "splitDate": "2023-06-01",
+      "regulatedRateBefore": 2.55,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "yonden",
@@ -4230,41 +4256,41 @@
       "companyKey": "kyuden",
       "year": 2021,
       "month": 8,
-      "freeRate": -1.02,
-      "regulatedRate": -1.02,
-      "publishedAt": "2021-08-01"
+      "freeRate": -1.05,
+      "regulatedRate": -1.05,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2021,
       "month": 9,
-      "freeRate": -0.8,
-      "regulatedRate": -0.8,
-      "publishedAt": "2021-09-01"
+      "freeRate": -0.82,
+      "regulatedRate": -0.82,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2021,
       "month": 10,
-      "freeRate": -0.56,
-      "regulatedRate": -0.56,
-      "publishedAt": "2021-10-01"
+      "freeRate": -0.57,
+      "regulatedRate": -0.57,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2021,
       "month": 11,
-      "freeRate": -0.27,
-      "regulatedRate": -0.27,
-      "publishedAt": "2021-11-01"
+      "freeRate": -0.28,
+      "regulatedRate": -0.28,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2021,
       "month": 12,
-      "freeRate": 0.0,
-      "regulatedRate": 0.0,
-      "publishedAt": "2021-12-01"
+      "freeRate": -0.01,
+      "regulatedRate": -0.01,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
@@ -4278,185 +4304,188 @@
       "companyKey": "kyuden",
       "year": 2022,
       "month": 2,
-      "freeRate": 0.88,
-      "regulatedRate": 0.88,
-      "publishedAt": "2022-02-01"
+      "freeRate": 0.89,
+      "regulatedRate": 0.89,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2022,
       "month": 3,
-      "freeRate": 1.33,
-      "regulatedRate": 1.33,
-      "publishedAt": "2022-03-01"
+      "freeRate": 1.34,
+      "regulatedRate": 1.34,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2022,
       "month": 4,
-      "freeRate": 1.55,
-      "regulatedRate": 1.55,
-      "publishedAt": "2022-04-01"
+      "freeRate": 1.57,
+      "regulatedRate": 1.57,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2022,
       "month": 5,
-      "freeRate": 1.7,
-      "regulatedRate": 1.7,
-      "publishedAt": "2022-05-01"
+      "freeRate": 1.72,
+      "regulatedRate": 1.72,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2022,
       "month": 6,
-      "freeRate": 1.82,
-      "regulatedRate": 1.82,
-      "publishedAt": "2022-06-01"
+      "freeRate": 1.85,
+      "regulatedRate": 1.85,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2022,
       "month": 7,
-      "freeRate": 2.42,
-      "regulatedRate": 1.86,
-      "publishedAt": "2022-07-01"
+      "freeRate": 2.48,
+      "regulatedRate": 1.92,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2022,
       "month": 8,
-      "freeRate": 3.24,
-      "regulatedRate": 1.86,
-      "publishedAt": "2022-08-01"
+      "freeRate": 3.32,
+      "regulatedRate": 1.94,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2022,
       "month": 9,
-      "freeRate": 4.5,
-      "regulatedRate": 1.86,
-      "publishedAt": "2022-09-01"
+      "freeRate": 4.58,
+      "regulatedRate": 1.94,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2022,
       "month": 10,
-      "freeRate": 5.74,
-      "regulatedRate": 1.86,
-      "publishedAt": "2022-10-01"
+      "freeRate": 5.82,
+      "regulatedRate": 1.94,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2022,
       "month": 11,
-      "freeRate": 6.69,
-      "regulatedRate": 1.86,
-      "publishedAt": "2022-11-01"
+      "freeRate": 6.77,
+      "regulatedRate": 1.94,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2022,
       "month": 12,
-      "freeRate": 7.55,
-      "regulatedRate": 1.86,
-      "publishedAt": "2022-12-01"
+      "freeRate": 7.63,
+      "regulatedRate": 1.94,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 1,
-      "freeRate": 8.04,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-01-01"
+      "freeRate": 8.12,
+      "regulatedRate": 1.94,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 2,
-      "freeRate": 8.43,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-02-01"
+      "freeRate": 8.51,
+      "regulatedRate": 1.94,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 3,
-      "freeRate": 8.11,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-03-01"
+      "freeRate": 8.19,
+      "regulatedRate": 1.94,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 4,
-      "freeRate": 7.47,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-04-01"
+      "freeRate": 7.48,
+      "regulatedRate": 1.87,
+      "splitDate": "2023-04-01",
+      "freeRateBefore": 7.55,
+      "regulatedRateBefore": 1.94,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 5,
-      "freeRate": 6.81,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-05-01"
+      "freeRate": 6.8,
+      "regulatedRate": 1.85,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 6,
-      "freeRate": 6.19,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-06-01"
+      "freeRate": 6.17,
+      "regulatedRate": 1.84,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 7,
-      "freeRate": 5.43,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-07-01"
+      "freeRate": 5.41,
+      "regulatedRate": 1.84,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 8,
-      "freeRate": 4.52,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-08-01"
+      "freeRate": 4.5,
+      "regulatedRate": 1.84,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 9,
-      "freeRate": 3.67,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-09-01"
+      "freeRate": 3.65,
+      "regulatedRate": 1.84,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 10,
-      "freeRate": 3.14,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-10-01"
+      "freeRate": 3.12,
+      "regulatedRate": 1.84,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 11,
-      "freeRate": 2.87,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-11-01"
+      "freeRate": 2.85,
+      "regulatedRate": 1.84,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2023,
       "month": 12,
-      "freeRate": 2.61,
-      "regulatedRate": 1.86,
-      "publishedAt": "2023-12-01"
+      "freeRate": 2.6,
+      "regulatedRate": 1.85,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
@@ -4470,25 +4499,25 @@
       "companyKey": "kyuden",
       "year": 2024,
       "month": 2,
-      "freeRate": 2.6,
-      "regulatedRate": 1.86,
-      "publishedAt": "2024-02-01"
+      "freeRate": 2.62,
+      "regulatedRate": 1.88,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2024,
       "month": 3,
-      "freeRate": 2.65,
-      "regulatedRate": 1.86,
-      "publishedAt": "2024-03-01"
+      "freeRate": 2.67,
+      "regulatedRate": 1.88,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2024,
       "month": 4,
-      "freeRate": 2.53,
-      "regulatedRate": 1.86,
-      "publishedAt": "2024-04-01"
+      "freeRate": 2.54,
+      "regulatedRate": 1.87,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
@@ -4518,89 +4547,89 @@
       "companyKey": "kyuden",
       "year": 2024,
       "month": 8,
-      "freeRate": 2.19,
-      "regulatedRate": 1.86,
-      "publishedAt": "2024-08-01"
+      "freeRate": 2.2,
+      "regulatedRate": 1.87,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2024,
       "month": 9,
-      "freeRate": 2.19,
-      "regulatedRate": 1.86,
-      "publishedAt": "2024-09-01"
+      "freeRate": 2.21,
+      "regulatedRate": 1.88,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2024,
       "month": 10,
-      "freeRate": 2.26,
-      "regulatedRate": 1.86,
-      "publishedAt": "2024-10-01"
+      "freeRate": 2.28,
+      "regulatedRate": 1.88,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2024,
       "month": 11,
-      "freeRate": 2.23,
-      "regulatedRate": 1.86,
-      "publishedAt": "2024-11-01"
+      "freeRate": 2.25,
+      "regulatedRate": 1.88,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2024,
       "month": 12,
-      "freeRate": 2.09,
-      "regulatedRate": 1.86,
-      "publishedAt": "2024-12-01"
+      "freeRate": 2.1,
+      "regulatedRate": 1.87,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2025,
       "month": 1,
-      "freeRate": 1.97,
-      "regulatedRate": 1.86,
-      "publishedAt": "2025-01-01"
+      "freeRate": 1.96,
+      "regulatedRate": 1.85,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2025,
       "month": 2,
-      "freeRate": 1.99,
-      "regulatedRate": 1.86,
-      "publishedAt": "2025-02-01"
+      "freeRate": 1.98,
+      "regulatedRate": 1.85,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2025,
       "month": 3,
-      "freeRate": 2.09,
-      "regulatedRate": 1.86,
-      "publishedAt": "2025-03-01"
+      "freeRate": 2.07,
+      "regulatedRate": 1.84,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2025,
       "month": 4,
-      "freeRate": 2.2,
-      "regulatedRate": 1.86,
-      "publishedAt": "2025-04-01"
+      "freeRate": 2.19,
+      "regulatedRate": 1.85,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2025,
       "month": 5,
-      "freeRate": 2.11,
-      "regulatedRate": 1.86,
-      "publishedAt": "2025-05-01"
+      "freeRate": 2.1,
+      "regulatedRate": 1.85,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
       "year": 2025,
       "month": 6,
-      "freeRate": 1.92,
-      "regulatedRate": 1.86,
-      "publishedAt": "2025-06-01"
+      "freeRate": 1.91,
+      "regulatedRate": 1.85,
+      "publishedAt": "2026-11-08"
     },
     {
       "companyKey": "kyuden",
