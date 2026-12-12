@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 336" width="360" height="336" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif">
+  <defs>
+  </defs>
+
+  <!-- 図面の切り抜き：廊下 -->
+  <rect x="2" y="2" width="356" height="192" rx="14" fill="#fff" stroke="#C9D6E3" stroke-width="2"/>
+  <rect x="14" y="12" width="88" height="22" rx="11" fill="#EEF2F6"/>
+  <text x="58" y="28" font-size="12" font-weight="700" fill="#5B6B7B" text-anchor="middle">図面の切り抜き</text>
+  <g fill="none" stroke="#9AA8B6" stroke-linecap="round">
+    <!-- 廊下の壁（上下）と奥の壁 -->
+    <path d="M20 66 H214 V136 H20" stroke-width="5"/>
+    <!-- 入口（左の壁）とドア -->
+    <path d="M20 66 V80 M20 122 V136" stroke-width="5"/>
+    <path d="M20 122 L58 122" stroke-width="2.5"/>
+    <path d="M58 122 A38 38 0 0 0 20 84" stroke-width="1.6" stroke-dasharray="3 3"/>
+    <!-- 上の部屋の扉 -->
+    <path d="M126 66 H160" stroke="#fff" stroke-width="7"/>
+    <path d="M126 66 L126 40" stroke-width="2.5"/>
+    <path d="M126 40 A26 26 0 0 1 152 66" stroke-width="1.6" stroke-dasharray="3 3"/>
+    <!-- 天井の照明 -->
+    <circle cx="118" cy="101" r="9" stroke-width="2"/>
+    <path d="M111.6 94.6 L124.4 107.4 M124.4 94.6 L111.6 107.4" stroke-width="1.5"/>
+  </g>
+  <!-- いまのスイッチ（奥の下の壁） -->
+  <circle cx="202" cy="128" r="6" fill="#fff" stroke="#5B6B7B" stroke-width="2"/>
+  <text x="202" y="131.5" font-size="8" font-weight="800" fill="#5B6B7B" text-anchor="middle">S</text>
+  <text x="202" y="158" font-size="11" fill="#5B6B7B" text-anchor="middle">いまのスイッチ</text>
+  <text x="118" y="158" font-size="11" fill="#9AA8B6" text-anchor="middle">廊下</text>
+  <text x="34" y="158" font-size="11" fill="#9AA8B6" text-anchor="middle">入口</text>
+
+  <!-- 書き込み（アプリの連絡帳の書き込みで作れる形 = 丸・まっすぐの矢印・文字） -->
+  <circle cx="34" cy="74" r="12" fill="#E53935" fill-opacity=".2" stroke="#E53935" stroke-width="3"/>
+  <g stroke="#E53935" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M230 82 L49 75"/>
+    <path d="M49 75 L61.5 68.8 M49 75 L61 82.2"/>
+  </g>
+  <rect x="238" y="62" width="112" height="46" rx="6" fill="#fff" fill-opacity=".9"/>
+  <text x="244" y="81" font-size="13" font-weight="700" fill="#E53935">ここにスイッチを</text>
+  <text x="244" y="100" font-size="13" font-weight="700" fill="#E53935">入口の横</text>
+
+  <!-- どこを・どうしたいか・なぜ -->
+  <g font-size="13">
+    <rect x="2" y="208" width="356" height="126" rx="14" fill="#F7F9FB" stroke="#E2E8EE" stroke-width="2"/>
+    <rect x="16" y="222" width="92" height="26" rx="13" fill="#E3EEF8"/>
+    <text x="62" y="240" font-weight="700" fill="#2F6EA5" text-anchor="middle">どこを</text>
+    <text x="122" y="240" fill="#1F2A36">廊下の、ドアの横</text>
+
+    <rect x="16" y="258" width="92" height="26" rx="13" fill="#E3EEF8"/>
+    <text x="62" y="276" font-weight="700" fill="#2F6EA5" text-anchor="middle">どうしたいか</text>
+    <text x="122" y="276" fill="#1F2A36">照明のスイッチを移したい</text>
+
+    <rect x="16" y="294" width="92" height="26" rx="13" fill="#E3EEF8"/>
+    <text x="62" y="312" font-weight="700" fill="#2F6EA5" text-anchor="middle">なぜ</text>
+    <text x="122" y="312" fill="#1F2A36">今の位置は入口から遠い</text>
+  </g>
+</svg>

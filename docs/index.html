@@ -59,7 +59,10 @@
     {"@type": "Question", "name": "一条公式アプリ「iサポ」と何が違うのですか？", "acceptedAnswer": {"@type": "Answer", "text": "iサポは一条工務店の公式アプリです。このアプリは、iサポで受け取った図面や見積りのPDFを取り込んで「前回からどこが変わったか」を確認したり、見積りの増減を追ったりするための、施主が個人で作った非公式のツールです。"}},
     {"@type": "Question", "name": "図面の差分がうまく出ません。", "acceptedAnswer": {"@type": "Answer", "text": "新旧の図面の位置・大きさ・ページの組み合わせがずれていると、変更のない場所まで赤と青になります。差分画面の「調整」メニューにある位置合わせ・サイズ合わせ・ページの組み合わせで直せます。細かい差分が多すぎるときは、差分の表示を「すっきり」にしてください。症状別の対処はマニュアルの「図面の差分がうまく出ない」にまとめています。"}},
     {"@type": "Question", "name": "「サイレントフィリピン」とは何ですか？このアプリで見つけられますか？", "acceptedAnswer": {"@type": "Answer", "text": "一条工務店の図面修正で、依頼していない箇所までひっそり変わっていることを指す、施主の間の俗称です。「サイレント修正」とも呼ばれます。窓の位置が少し動いていた、コンセントが消えていた、といった例が報告されています。このアプリの「図面チェック」は新旧2枚の図面を重ね合わせて変更箇所を赤・青で色分けするので、目視では見落としがちな小さな変更も確認できます。確認のしかたは「サイレントフィリピンとは？図面の変更点を確認する方法」にまとめています。"}},
-    {"@type": "Question", "name": "無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "無料です。画面の下部に広告が表示されますが、ほとんどの機能を制限なくお使いいただけます。11月1日から、無料版では新しい図面番号を保存するときに古い図面番号との入れ替えが必要になります（保存している図面番号が 3 件より少ないうちは、入れ替えなしで保存できます）。買い切りのプレミアムでは、広告の非表示と図面番号の件数の制限なしの保存に加えて、お手入れ当番表の「家族と共有」をはじめられます（招待された家族は無料で参加できます）。"}},
+    {"@type": "Question", "name": "無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "無料です。画面の下部に広告が表示されますが、ほとんどの機能を制限なくお使いいただけます。無料版では、新しい図面番号を保存するときに古い図面番号との入れ替えが必要になる場合があります（保存している図面番号が 3 件より少ないうちは、入れ替えなしで保存できます）。図面自由帳は 1 冊まで作れます。買い切りのプレミアムでは、図面番号を件数の制限なく保存でき、図面自由帳を冊数の制限なく作れます。さらに、お手入れ当番表の「家族と共有」をはじめられ（招待された家族は無料で参加できます）、広告も表示されなくなります。"}},
+    {"@type": "Question", "name": "ウチメモ+ のメモはどうなりましたか？", "acceptedAnswer": {"@type": "Answer", "text": "ウチメモ+ のメモは、2.0 から打ち合わせ連絡帳の「メモ」に移りました。今までのメモは、そのまま見られます。図面チェックの画面で長押しして付けたメモは、図面の近い位置に移り、「位置を確認してください」と表示されます。移ったメモの見かたは、マニュアルの「ウチメモ+ から移ったメモ」にまとめています。"}},
+    {"@type": "Question", "name": "2.0 に更新したら、でんき通信簿の過去の金額が変わりました。", "acceptedAnswer": {"@type": "Answer", "text": "2.0 では、過去の月をその時期の料金表で計算し直すため、前のバージョンと金額が変わることがあります。料金プランをプリセットにすると、料金の改定が自動で届きます（単価を自分で入力したプランは、料金の改定を自分で入力します）。でんき通信簿の「クラス」に提出した月の数字が変わったときは、でんき通信簿に案内が出て、そこから今の数字で提出し直せます。"}},
+    {"@type": "Question", "name": "iPad・タブレットでも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。iPad や Android タブレットの大きな画面では、自動でタブレット向けの表示になります。左のメニューで機能を切り替えられ、見積り管理・仕様書チェック・ドキュメント管理・打ち合わせ連絡帳では、一覧と中身を左右に並べて見られます。画面を分割して幅が狭くなると、スマートフォンと同じ表示になります。お手入れ当番表のホームウィジェットは、iPad の大きなサイズにも対応しています。"}},
     {"@type": "Question", "name": "一条工務店の公式アプリですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。施主個人が自分の家づくりのために開発した非公式アプリです。一条工務店とは一切関係がありません。"}}
   ]
 }
@@ -152,6 +155,28 @@
   .hero-proof .num small{font-size:.95rem;font-weight:700}
   .hero-proof .lbl{font-size:.74rem;opacity:.88;line-height:1.25}
   .hero-proof .sep{width:1px;height:30px;background:rgba(255,255,255,.35)}
+
+  /* ---- 2.0 の印と帯（2.0〜） ---- */
+  .v2-mark{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;background:#fff;color:var(--brand);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px}
+  .v2-band{position:relative;z-index:2;padding:0 20px;margin-top:-36px}
+  .v2-band-inner{
+    max-width:1000px;margin:0 auto;background:#fff;border-radius:18px;
+    box-shadow:0 10px 32px rgba(0,0,0,.12);padding:20px 24px 16px;
+    display:grid;grid-template-columns:auto 1fr;gap:8px 28px;align-items:center;
+  }
+  .v2-head{font-size:.85rem;font-weight:800;color:var(--brand);margin-bottom:2px}
+  .v2-new{font-size:.68rem;font-weight:800;color:#fff;background:#E53935;border-radius:4px;padding:1px 6px;margin-right:8px;vertical-align:2px}
+  .v2-catch{font-size:1.45rem;font-weight:800;line-height:1.35;color:var(--ink)}
+  .v2-ribbons{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+  .v2-ribbons li{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;font-weight:700;color:var(--ink);background:#f5f6f8;border-radius:999px;padding:4px 12px 4px 6px}
+  .v2-ribbons li::before{content:"";width:8px;height:18px;border-radius:2px;background:var(--c)}
+  .v2-more{grid-column:2;font-size:.85rem;font-weight:700;margin:0}
+  @media(max-width:840px){
+    .v2-band{padding:0 12px;margin-top:-28px}
+    .v2-band-inner{grid-template-columns:1fr;padding:16px 16px 12px;gap:8px}
+    .v2-catch{font-size:1.3rem}
+    .v2-more{grid-column:1}
+  }
 
   /* ---- Lanes (家づくり中 / 入居済み) ---- */
   .lanes{background:var(--bg);padding:56px 20px}
@@ -321,6 +346,63 @@
   .feat-memo .feature-icon{background:#FBE9E7;color:#E07B54}
   .feat-elec .feature-icon{background:#FFF8E1;color:#E8B931}
   .feat-maint .feature-icon{background:#E0F2F1;color:#4DB6AC}
+
+  /* ---- 2.0 で増えた 5 つ・大きい段（2.0〜） ---- */
+  .v2-five{background:#fff;padding:56px 20px}
+  .v2-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:8px}
+  .v2-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px 26px;overflow:hidden}
+  .v2-item::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--c)}
+  .v2-item-name{font-size:.82rem;font-weight:800;color:var(--ink);margin-bottom:2px}
+  .v2-n{display:inline-block;width:20px;height:20px;border-radius:50%;background:var(--c);color:#fff;font-size:.72rem;text-align:center;line-height:20px;margin-right:6px}
+  .v2-item-line{font-size:1.35rem;font-weight:800;line-height:1.35;margin-bottom:12px;color:var(--ink)}
+  .v2-ba{display:grid;grid-template-columns:1fr 18px 1fr;align-items:start;gap:6px;margin-bottom:12px}
+  .v2-ba-wide{grid-template-columns:.55fr 18px 1.45fr}
+  .v2-ba figure{margin:0}
+  .v2-ba img{width:100%;height:auto;border-radius:10px;border:1px solid #ddd;background:#f3f3f3;display:block}
+  .v2-ba figcaption{font-size:.72rem;color:var(--muted);text-align:center;margin-top:5px;line-height:1.45}
+  .v2-arr{align-self:center;text-align:center;font-weight:800;color:var(--c)}
+  .v2-item > p{font-size:.86rem;color:var(--muted);line-height:1.75;margin-bottom:6px}
+  .v2-more{font-size:.85rem;font-weight:700}
+  .v2-motion,.v2-one{margin:0 0 12px}
+  .v2-motion video,.v2-one img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #ddd;background:#f3f3f3}
+  .v2-motion.v2-tall video{width:auto;max-width:100%;max-height:min(400px,50vh);margin:0 auto}
+  .v2-motion figcaption,.v2-one figcaption{font-size:.72rem;color:var(--muted);text-align:center;margin-top:5px;line-height:1.45}
+  .v2-big{padding:56px 20px}
+  .v2-renraku{background:linear-gradient(180deg,#fff7f3 0%,var(--bg) 100%)}
+  .v2-jiyucho{background:#fff}
+  .v2-eyebrow{display:inline-block;font-size:.75rem;font-weight:800;color:#b5532d;background:#FBE9E7;border-radius:999px;padding:3px 12px;margin-bottom:10px}
+  .v2-eyebrow-sketch{color:#34507F;background:#E7EDF6}
+  .v2-big-title{font-size:2rem;font-weight:800;line-height:1.3;margin-bottom:10px;color:var(--ink)}
+  .v2-big-lead{font-size:.95rem;color:var(--muted);line-height:1.8;margin-bottom:22px;max-width:640px}
+  .v2-pains{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
+  .v2-pain,.v2-step{margin:0;background:#fff;border:1px solid #eee;border-radius:12px;overflow:hidden}
+  .v2-pain img,.v2-step img{width:100%;height:auto;display:block;border-bottom:1px solid #eee}
+  .v2-pain figcaption,.v2-step figcaption{font-size:.8rem;color:var(--muted);padding:10px 12px;line-height:1.6}
+  .v2-pain figcaption strong,.v2-step figcaption strong{display:block;font-size:.98rem;color:var(--ink);margin-bottom:2px}
+  .v2-turn{text-align:center;font-weight:800;color:#b5532d;margin:6px 0 16px}
+  .v2-answers{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .v2-ans{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+  .v2-ans img{width:100%;height:auto;border-radius:14px;border:4px solid #1a1a1a;background:#000}
+  .v2-ans h3{font-size:1.05rem;font-weight:800;line-height:1.45;margin-bottom:6px;color:var(--ink)}
+  .v2-ans h3{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+  .v2-pain figcaption{text-wrap:pretty}
+  .v2-k{display:block;font-size:.72rem;color:#b5532d;margin-bottom:2px}
+  .v2-ans p{font-size:.84rem;color:var(--muted);line-height:1.7}
+  .v2-ans .v2-ans-link{font-size:.82rem;font-weight:600;margin-top:6px}
+  .v2-closing{text-align:center;padding-top:22px}
+  .v2-closing-line{font-size:1.5rem;font-weight:800;margin-bottom:6px}
+  .v2-closing p{font-size:.86rem;color:var(--muted);margin-bottom:6px}
+  .v2-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}
+  @media(max-width:840px){
+    .v2-five,.v2-big{padding:40px 16px}
+    .v2-pains,.v2-steps{grid-template-columns:1fr}
+    .v2-answers{grid-template-columns:1fr}
+    .v2-big-title{font-size:1.7rem}
+  }
+  @media(max-width:480px){
+    .v2-ans{grid-template-columns:1fr}
+    .v2-ans img{width:min(240px,64%);justify-self:center}
+  }
 
   /* ---- Sub features ---- */
   .subfeatures{background:#f5f7fa}
@@ -570,7 +652,7 @@
     </div>
     <nav class="header-nav">
       <a href="#voices">施主の声</a>
-      <a href="#features">機能</a>
+      <a href="#v2-new">機能</a>
       <a href="#screenshots" class="nav-lite">画面</a>
       <a href="#steps">はじめかた</a>
       <a href="#faq">FAQ</a>
@@ -584,7 +666,7 @@
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="モバイルメニュー">
     <a href="#voices" onclick="document.querySelector('.mobile-nav').classList.remove('open')">施主の声</a>
-    <a href="#features" onclick="document.querySelector('.mobile-nav').classList.remove('open')">機能</a>
+    <a href="#v2-new" onclick="document.querySelector('.mobile-nav').classList.remove('open')">機能</a>
     <a href="#screenshots" onclick="document.querySelector('.mobile-nav').classList.remove('open')">画面</a>
     <a href="#steps" onclick="document.querySelector('.mobile-nav').classList.remove('open')">はじめかた</a>
     <a href="#faq" onclick="document.querySelector('.mobile-nav').classList.remove('open')">FAQ</a>
@@ -605,7 +687,7 @@
         <div class="hero-icon">
           <img src="images/icon.webp" alt="アプリアイコン" width="720" height="720" decoding="async">
         </div>
-        <p class="brand-name">施主手帳<span class="old-name">（旧名：ICHIJO施主手帳）</span><small>一条工務店の施主のためのサポートアプリ（非公式）</small></p>
+        <p class="brand-name">施主手帳<span class="v2-mark">2.0</span><span class="old-name">（旧名：ICHIJO施主手帳）</span><small>一条工務店の施主のためのサポートアプリ（非公式）</small></p>
       </div>
       <h1>前回の図面から、<br>どこが変わった？</h1>
       <p class="tagline">新旧2枚の図面を選んで比較するだけ。<br>変わった場所が赤と青で浮かび上がります。<br>見積りも仕様書も同じように、家づくりから入居後の暮らしまで。</p>
@@ -632,10 +714,27 @@
       <a class="hero-manual-link" href="manual.html">📖 詳しい使い方はユーザーマニュアルへ</a>
     </div>
     <div class="hero-phone">
-      <img src="images/home_ieduzukuri.webp" alt="ホーム画面（家づくりモード）" width="720" height="1564" decoding="async">
+      <img src="images/home_hero.webp" alt="ホーム画面（マイホームのカード・スケジュールとカウントダウン・機能のボタン）" width="720" height="1565" decoding="async">
     </div>
   </div>
 </section>
+
+<div class="v2-band" aria-label="施主手帳 2.0">
+  <div class="v2-band-inner">
+    <div class="v2-band-text">
+      <p class="v2-head"><span class="v2-new">NEW</span>施主手帳 2.0</p>
+      <p class="v2-catch">覚えておくのは、手帳の仕事。</p>
+    </div>
+    <ul class="v2-ribbons">
+      <li style="--c:#E07B54">打ち合わせ連絡帳</li>
+      <li style="--c:#4E6FA8">図面自由帳</li>
+      <li style="--c:#44785D">ホーム</li>
+      <li style="--c:#D4A418">でんき通信簿</li>
+      <li style="--c:#8EC5E8">タブレット</li>
+    </ul>
+    <p class="v2-more"><a href="#v2-new">2.0 で増えたことを見る →</a></p>
+  </div>
+</div>
 
 <!-- Trust strip -->
 <div class="trust-strip">
@@ -655,6 +754,117 @@
   </div>
 </div>
 
+<section class="v2-five" id="v2-new">
+  <div class="section-inner">
+    <h2 class="section-title">2.0 で増えた 5 つ</h2>
+    <p class="section-subtitle">施主手帳 2.0 で加わった 5 つの機能です。</p>
+    <div class="v2-items">
+
+      <article class="v2-item" style="--c:#E07B54">
+        <p class="v2-item-name"><span class="v2-n">1</span>打ち合わせ連絡帳</p>
+        <h3 class="v2-item-line">直るまで、<br>忘れない。</h3>
+        <figure class="v2-motion v2-tall">
+          <video class="v2-clip" data-src="images/v2_renraku.mp4" poster="images/v2_renraku_poster.webp" width="540" height="1056" muted loop playsinline preload="none" aria-label="連絡帳の反映待ちの確認事項を開き、新しい図面で前の版と見比べて、［反映されている］で完了にする様子"></video>
+          <figcaption>反映待ちの確認事項を、新しい図面でチェックして完了にする</figcaption>
+        </figure>
+        <p>直してほしい所や、図面チェックで見つけた「知らないうちに変わっていた所」を、確認事項として登録できます。打ち合わせごとに議題が自動で集まり、新しい図面が届いたら、決まったことが反映されたかを確認して完了にできます。</p>
+        <a class="v2-more" href="#v2-renraku">くわしく見る →</a>
+      </article>
+
+      <article class="v2-item" style="--c:#4E6FA8">
+        <p class="v2-item-name"><span class="v2-n">2</span>図面自由帳</p>
+        <h3 class="v2-item-line">図面に、<br>暮らしを書き足す。</h3>
+        <figure class="v2-motion v2-tall">
+          <video class="v2-clip" data-src="images/v2_jiyucho.mp4" poster="images/v2_jiyucho_poster.webp" width="540" height="1056" muted loop playsinline preload="none" aria-label="図面自由帳の書き込む画面で、窓の幅の寸法を書き、ソファの大きさの四角を置き、コンセントの記号を置く様子"></video>
+          <figcaption>寸法を書き、家具の四角を置き、コンセントの記号を置く</figcaption>
+        </figure>
+        <p>図面の PDF に、測った寸法・家具の置き場所・メモを書き込み、名前を付けて保存できます。元の図面の PDF は変わりません。新しい版の図面が届いたら、書き込みを新しい版へ移せます。</p>
+        <a class="v2-more" href="#v2-jiyucho">くわしく見る →</a>
+      </article>
+
+      <article class="v2-item" style="--c:#44785D">
+        <p class="v2-item-name"><span class="v2-n">3</span>ホーム</p>
+        <h3 class="v2-item-line">ホームの間取りも、<br>自分で。</h3>
+        <figure class="v2-motion v2-tall">
+          <video class="v2-clip" data-src="images/v2_home.mp4" poster="images/v2_home_poster.webp" width="540" height="954" muted loop playsinline preload="none" aria-label="ホームの編集を始めて、カウントダウンのカードとボタンを並べ替える様子"></video>
+          <figcaption>カードとボタンを並べ替える</figcaption>
+        </figure>
+        <p>ホームを長押しすると、カードとボタンを好きな場所へ動かせます。スケジュールやブックマークのカードも置けます。</p>
+        <a class="v2-more" href="manual.html#home">くわしく見る →</a>
+      </article>
+
+      <article class="v2-item" style="--c:#D4A418">
+        <p class="v2-item-name"><span class="v2-n">4</span>でんき通信簿</p>
+        <h3 class="v2-item-line">料金の改定は、<br>アプリが追いかける。</h3>
+        <figure class="v2-one">
+          <img src="images/v2_denki.webp" alt="料金プランの料金表の一覧。改定で加わった 2026/11/01 からの料金表に「今」の札" width="720" height="340" loading="lazy" decoding="async">
+          <figcaption>改定で新しい料金表が加わり、「今」の札が付く</figcaption>
+        </figure>
+        <p>プリセットの料金プランは、料金の改定があると新しい料金表が自動で加わり、その日からの金額に使われます。</p>
+        <a class="v2-more" href="manual.html#electricity-plan">くわしく見る →</a>
+      </article>
+
+      <article class="v2-item" style="--c:#8EC5E8">
+        <p class="v2-item-name"><span class="v2-n">5</span>タブレット</p>
+        <h3 class="v2-item-line">タブレットなら、<br>広げたぶんだけ。</h3>
+        <figure class="v2-motion">
+          <video class="v2-clip" data-src="images/v2_tablet.mp4" poster="images/v2_tablet_poster.webp" width="960" height="704" muted loop playsinline preload="none" aria-label="iPad の横の画面の図面チェックで、変わった所を指で広げ、旧と新を切り替えてから、左右に並べてもう一度広げる様子"></video>
+          <figcaption>iPad（横）・図面チェックの差分 → 旧 / 新 → ［左右］</figcaption>
+        </figure>
+        <p>iPad や Android タブレットの大きな画面では、左のメニューと、一覧と中身を左右に並べた表示になります。図面チェックでは、変わった所（赤と青）を広げて、［旧］［新］を切り替えて見比べられます。［左右］にすると 2 つの版が横に並び、広げると左右とも同じ所が大きくなります。</p>
+        <a class="v2-more" href="manual.html#tablet">くわしく見る →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="v2-big v2-renraku" id="v2-renraku">
+  <div class="section-inner">
+    <span class="v2-eyebrow">打ち合わせ連絡帳</span>
+    <h2 class="v2-big-title">直るまで、<br>忘れない。</h2>
+    <p class="v2-big-lead">気づいたことを確認事項として登録し、打ち合わせで伝え、新しい図面で直ったのをチェックして完了にするまでを、ひとつの一覧で管理できます。</p>
+    <div class="v2-pains">
+      <figure class="v2-pain"><img src="images/v2_renraku_pain1.webp" alt="赤ペンの書き込みでいっぱいの紙の図面" width="720" height="540" loading="lazy" decoding="async"><figcaption><strong>気づくたび、図面に書き込む。</strong>直してほしい所も、知らないうちに変わっていた所も。書き込みが増えるほど整理がつかず、全体の件数も、一件ごとの状況も把握できなくなる。</figcaption></figure>
+      <figure class="v2-pain"><img src="images/v2_renraku_pain2.webp" alt="赤ペンの書き込みと付箋の付いた図面が何枚も重なった机に、「どこに書いたっけ…」「これ、言ったっけ？」の字" width="720" height="540" loading="lazy" decoding="async"><figcaption><strong>──全部、伝えられた？</strong>打ち合わせの場で、書き込みを一件ずつ探しながら伝えるうちに、どれを伝えて、どれをまだ伝えていないのかが分からなくなる。</figcaption></figure>
+      <figure class="v2-pain"><img src="images/v2_renraku_pain3.webp" alt="前の図面と新しい図面を並べ、どこが直ったか分からない所に「？」が付いた机" width="720" height="540" loading="lazy" decoding="async"><figcaption><strong>──で、どれが直った？</strong>新しい図面が届いても、前の図面の書き込みと一件ずつ見比べないと、どれが直ったのか分からない。</figcaption></figure>
+    </div>
+    <p class="v2-turn">打ち合わせ連絡帳なら</p>
+    <div class="v2-answers">
+      <div class="v2-ans"><img src="images/meeting_notes_diff_pins.webp" alt="図面チェックの差分（赤と青）の上に、登録した確認事項の印が並ぶ画面" width="720" height="1565" loading="lazy" decoding="async">
+        <div><h3><span class="v2-k">1</span>全部、ひとつの一覧に。</h3><p>直してほしい所や、図面チェックで見つけた「知らないうちに変わっていた所」を、図面の位置とあわせて確認事項として登録できます。登録した確認事項は、件数と状態（確認中・回答あり・決定・完了）を一覧で確認できます。</p><p class="v2-ans-link"><a href="/guide/change-check/">変更点の確認方法を読む →</a></p></div></div>
+      <div class="v2-ans"><img src="images/meeting_notes_agenda_pdf.webp" alt="議題を A4 にまとめた PDF" width="720" height="1565" loading="lazy" decoding="async">
+        <div><h3><span class="v2-k">2</span>議題を全部、PDF で渡せる。</h3><p>スケジュールに登録した打ち合わせごとに、話し合う確認事項が議題として自動で集まります。議題は A4 の PDF に出力でき、打ち合わせの前に担当者へ共有できます。</p></div></div>
+      <div class="v2-ans"><img src="images/meeting_notes_meeting_mode.webp" alt="打ち合わせの当日に、議題を 1 件ずつ記録する画面" width="720" height="1565" loading="lazy" decoding="async">
+        <div><h3><span class="v2-k">3</span>1 件ずつ話して、その場で記録。</h3><p>打ち合わせの当日は、［打ち合わせを始める］から議題を 1 件ずつ開き、話し合った内容と結果（決定・持ち越し・取り下げ）を記録できます。</p></div></div>
+      <div class="v2-ans"><img src="images/meeting_notes_revision_check.webp" alt="新しい版の図面で、確認事項の位置を前の版と見比べる画面" width="720" height="1565" loading="lazy" decoding="async">
+        <div><h3><span class="v2-k">4</span>どれが直ったか、見て分かる。</h3><p>新しい版の図面・見積り・仕様書を取り込むと、決定した確認事項ごとに、登録した位置を前の版と新しい版で見比べられます。反映されていれば、［反映されている］を押して完了にできます。</p></div></div>
+    </div>
+    <div class="v2-closing">
+      <p class="v2-closing-line">直るまで、忘れない。</p>
+      <p>今までのウチメモ+ のメモは、アプリを更新すると打ち合わせ連絡帳の「メモ」に移ります。</p>
+      <p class="f-more"><a href="manual.html#meeting-notes">使い方を見る →</a></p>
+      <p class="f-more"><a href="/guide/meeting-requests/">依頼と指摘を漏れなく管理する方法を読む →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 図面自由帳の大きい段（自由帳の動画の流れ = 寸法 → 家具の四角 → スタンプ。写真・家具の型は 2.0 に無い = 書かない） ===== -->
+<section class="v2-big v2-jiyucho" id="v2-jiyucho">
+  <div class="section-inner">
+    <span class="v2-eyebrow v2-eyebrow-sketch">図面自由帳</span>
+    <h2 class="v2-big-title">図面に、<br>暮らしを書き足す。</h2>
+    <p class="v2-big-lead">図面の PDF の上に、自分用の書き込みを重ねて保存できます。引っ越しに向けた採寸、家具の置き場所の検討、住んでからの記録に使えます。元の図面の PDF は変わりません。</p>
+    <div class="v2-steps">
+      <figure class="v2-step"><img src="images/v2_jiyucho_step1.webp" alt="測った寸法を書き込んだ図面" width="720" height="720" loading="lazy" decoding="async"><figcaption><strong>測った寸法を書く</strong>窓のレールの幅や冷蔵庫の置き場など、測った長さを寸法として図面に書き込めます。</figcaption></figure>
+      <figure class="v2-step"><img src="images/v2_jiyucho_step2.webp" alt="家具の大きさの四角を置いた図面" width="720" height="720" loading="lazy" decoding="async"><figcaption><strong>家具の置き場所を考える</strong>家具の大きさの四角を図面に置き、大きさと向きを合わせて、置き場所を検討できます。</figcaption></figure>
+      <figure class="v2-step"><img src="images/v2_jiyucho_step3.webp" alt="スタンプを置いた図面" width="720" height="720" loading="lazy" decoding="async"><figcaption><strong>スタンプで印を付ける</strong>コンセント・スイッチの記号や、追加・移動・修正・削除の札を置けます。</figcaption></figure>
+      <figure class="v2-step"><img src="images/v2_jiyucho_step4.webp" alt="新しい版の図面に書き込みを重ねた画面" width="720" height="720" loading="lazy" decoding="async"><figcaption><strong>新しい版の図面へ移す</strong>新しい版の図面が届いたら、書き込みを新しい版に重ねて位置を確認してから、新しい版へ移せます。</figcaption></figure>
+    </div>
+    <p class="f-more" style="text-align:center"><a href="manual.html#annotated-drawings">使い方を見る →</a></p>
+  </div>
+</section>
+
 <!-- Lanes -->
 <section class="lanes" id="lanes" aria-label="ご利用の段階に合わせた機能">
   <div class="lane-grid">
@@ -669,7 +879,7 @@
         </ul>
         <a class="lane-more" href="#features">家づくり中の機能を見る →</a>
       </div>
-      <div class="lane-phone"><img src="images/home_ieduzukuri.webp" alt="ホーム画面（家づくりモード）" width="720" height="1564" loading="lazy" decoding="async"></div>
+      <div class="lane-phone"><img src="images/home_hero.webp" alt="ホーム画面（マイホームのカード・スケジュールとカウントダウン・機能のボタン）" width="720" height="1565" loading="lazy" decoding="async"></div>
     </div>
     <div class="lane living">
       <div>
@@ -677,13 +887,13 @@
         <h3>太陽光、本当に元が取れてる？</h3>
         <ul>
           <li>売電・自家消費・蓄電池の効果を月ごとに見える化</li>
-          <li>月の数字を提出して、提出した家の中での位置を「クラス」で確かめる</li>
+          <li>月の数字を提出して、提出した家の中での位置を「クラス」で確認する</li>
           <li>フィルター交換などのお手入れを消し込み、通知でお知らせ</li>
           <li>我が家のスペックをマイページにまとめてシェア</li>
         </ul>
         <a class="lane-more" href="#feat-electricity">入居後の機能を見る →</a>
       </div>
-      <div class="lane-phone"><img src="images/home_living.webp" alt="ホーム画面（暮らしモード）" width="720" height="1564" loading="lazy" decoding="async"></div>
+      <div class="lane-phone"><img src="images/home_living.webp" alt="ホーム画面（暮らしモード）" width="720" height="1565" loading="lazy" decoding="async"></div>
     </div>
   </div>
 </section>
@@ -732,13 +942,13 @@
 <!-- Features -->
 <section class="features" id="features">
   <div class="section-inner">
-    <h2 class="section-title">主要機能</h2>
+    <h2 class="section-title">これまでの機能も、そのまま</h2>
     <p class="section-subtitle">PDFを取り込むだけで、家づくりの書類をスマートに管理。入居後の暮らしもサポートします。</p>
 
     <div class="feature-row feat-doc">
       <div class="feature-media dual">
-        <img src="images/import_preview_list.webp" alt="PDF取り込み画面" width="720" height="1564" loading="lazy" decoding="async">
-        <img src="images/doc_list.webp" alt="ドキュメント一覧画面" width="720" height="1564" loading="lazy" decoding="async">
+        <img src="images/import_preview_list.webp" alt="PDF取り込み画面" width="720" height="1565" loading="lazy" decoding="async">
+        <img src="images/doc_list.webp" alt="ドキュメント一覧画面" width="720" height="1565" loading="lazy" decoding="async">
       </div>
       <div class="feature-text">
         <div class="feature-icon">📁</div>
@@ -756,7 +966,7 @@
 
     <div class="feature-row feat-diff reverse">
       <div class="feature-media dual">
-        <img src="images/diff_result_aligned.webp" alt="図面差分結果画面（赤＝削除・青＝追加）" width="720" height="1564" loading="lazy" decoding="async">
+        <img src="images/diff_result_aligned.webp" alt="図面差分結果画面（赤＝削除・青＝追加）" width="720" height="1565" loading="lazy" decoding="async">
         <img src="images/align_done.webp" alt="位置合わせ完了画面" width="720" height="1564" loading="lazy" decoding="async">
       </div>
       <div class="feature-text">
@@ -785,56 +995,37 @@
         <h3>見積り管理</h3>
         <p>見積りPDFを取り込むだけで全項目を自動抽出・構造化。手入力ゼロで金額の変動をバージョン間で追跡できます。</p>
         <ul>
-          <li>8つの費用区分（建物本体・申請・付帯・オプション等）を自動パース＆検算</li>
+          <li>8つの費用区分（建物本体・申請・付帯・オプション等）を自動で読み取り＆検算</li>
           <li>2版比較で追加・削除・金額変更を項目単位で一覧表示</li>
           <li>推移表で複数バージョンの金額変動を横スクロールで俯瞰</li>
           <li>CSVエクスポートで家族や営業担当との共有も簡単</li>
         </ul>
-        <p class="f-note">※ 古いフォーマットのPDFでは正しくパースできない場合があります。</p>
+        <p class="f-note">※ 古いフォーマットのPDFでは正しく読み取れない場合があります。</p>
         <p class="f-more"><a href="manual.html#estimate">使い方を見る →</a></p>
       </div>
     </div>
 
     <div class="feature-row feat-spec reverse">
       <div class="feature-media dual">
-        <img src="images/spec_detail.webp" alt="仕様書詳細画面（8セクションに自動構造化）" width="720" height="1564" loading="lazy" decoding="async">
-        <img src="images/spec_diff.webp" alt="仕様書2版比較画面" width="720" height="1564" loading="lazy" decoding="async">
+        <img src="images/spec_detail.webp" alt="仕様書詳細画面（8セクションに自動構造化）" width="720" height="1565" loading="lazy" decoding="async">
+        <img src="images/spec_diff.webp" alt="仕様書2版比較画面" width="720" height="1565" loading="lazy" decoding="async">
       </div>
       <div class="feature-text">
         <div class="feature-icon">📋</div>
-        <h3>仕様書チェック<small style="font-size:.75em;color:var(--faint)">（β）</small></h3>
-        <p>設備仕様書PDFを取り込むだけで自動的に構造化。修正のたびにページ構成が変わっても、どこが変わったかを2版比較で一目で把握できます。</p>
+        <h3>仕様書チェック</h3>
+        <p>画像入り仕様書のPDFを取り込むだけで自動的に構造化。修正のたびにページ構成が変わっても、どこが変わったかを2版比較で一目で把握できます。</p>
         <ul>
-          <li>設備仕様書PDFを自動パース — 8セクションに構造化</li>
+          <li>画像入り仕様書のPDFを自動で読み取り — 8セクションに構造化</li>
           <li>階→部屋→部位の階層表示で、変更箇所が一目瞭然</li>
           <li>追加・削除・変更を色分け表示 — 旧値・新値を併記で見比べ</li>
           <li>CSVエクスポートで打ち合わせ資料に活用</li>
         </ul>
-        <p class="f-note">※ 古いフォーマットのPDFでは正しくパースできない場合があります。</p>
+        <p class="f-note">※ 古いフォーマットのPDFでは正しく読み取れない場合があります。</p>
         <p class="f-more"><a href="manual.html#spec">使い方を見る →</a></p>
       </div>
     </div>
 
-    <div class="feature-row feat-memo">
-      <div class="feature-media dual">
-        <img src="images/memo_on_diff.webp" alt="図面差分上のピンメモ" width="720" height="1564" loading="lazy" decoding="async">
-        <img src="images/memo_list.webp" alt="メモ一覧画面" width="720" height="1564" loading="lazy" decoding="async">
-      </div>
-      <div class="feature-text">
-        <div class="feature-icon">📝</div>
-        <h3>ウチメモ+</h3>
-        <p>図面の閲覧中、差分チェック中、見積り確認中 — 気づいたことをその場でメモ。すべてのメモは元の画面・位置にリンクされ、ワンタップで戻れます。</p>
-        <ul>
-          <li>図面差分の上に直接ピン留め — 気になる箇所を座標付きで記録</li>
-          <li>見積り項目に紐づけてメモ — 「この金額変更の理由を営業に確認」など</li>
-          <li>全メモを横断検索、一覧画面から元の画面に即ジャンプ</li>
-          <li>CSV出力で打ち合わせ資料としてそのまま活用</li>
-        </ul>
-        <p class="f-more"><a href="manual.html#memo">使い方を見る →</a></p>
-      </div>
-    </div>
-
-    <div class="feature-row feat-elec reverse" id="feat-electricity">
+    <div class="feature-row feat-elec" id="feat-electricity">
       <div class="feature-media dual">
         <img src="images/electricity_monthly.webp" alt="でんき通信簿 月次レポート" width="720" height="1564" loading="lazy" decoding="async">
         <img src="images/electricity_recovery_chart.webp" alt="でんき通信簿 投資回収予測グラフ" width="720" height="1564" loading="lazy" decoding="async">
@@ -846,7 +1037,7 @@
         <ul>
           <li>毎月どれだけ得したかを、売電収入・自家消費節約・蓄電池節約まで合算して表示</li>
           <li>今月・今年・累計の3つの視点で振り返り</li>
-          <li>北海道電力から九州電力まで、主要な電力プランを内蔵</li>
+          <li>大手電力 9 社などの料金プランを内蔵し、料金の改定を自動で反映</li>
           <li>「あと何年で元が取れるか」を予測グラフで可視化</li>
           <li>最高発電の日、最低電気代の月など、記念すべき記録を自動で残します</li>
           <li>「クラス」：月の数字を提出すると、発電量や電気代などが提出した家の中で上位何%かが分かります</li>
@@ -855,7 +1046,7 @@
       </div>
     </div>
 
-    <div class="feature-row feat-maint">
+    <div class="feature-row feat-maint reverse">
       <div class="feature-media dual">
         <img src="images/maintenance_list.webp" alt="お手入れ当番表 一覧画面" width="720" height="1564" loading="lazy" decoding="async">
         <img src="images/maintenance_detail_sheet.webp" alt="お手入れ詳細シート" width="720" height="1564" loading="lazy" decoding="async">
@@ -923,27 +1114,27 @@
     <h2 class="section-title">アプリ画面</h2>
     <p class="section-subtitle">主要な画面のスクリーンショット（タップで拡大）</p>
     <div class="gallery">
-      <figure class="gallery-item"><img src="images/home_ieduzukuri.webp" alt="ホーム画面（家づくりモード）" width="720" height="1564" loading="lazy" decoding="async"><figcaption>ホーム（家づくりモード）</figcaption></figure>
-      <figure class="gallery-item"><img src="images/home_living.webp" alt="ホーム画面（暮らしモード）" width="720" height="1564" loading="lazy" decoding="async"><figcaption>ホーム（暮らしモード）</figcaption></figure>
-      <figure class="gallery-item"><img src="images/import_preview_list.webp" alt="PDF取り込み" width="720" height="1564" loading="lazy" decoding="async"><figcaption>PDF取り込み</figcaption></figure>
-      <figure class="gallery-item"><img src="images/doc_list.webp" alt="ドキュメント一覧" width="720" height="1564" loading="lazy" decoding="async"><figcaption>ドキュメント一覧</figcaption></figure>
-      <figure class="gallery-item"><img src="images/doc_group.webp" alt="図面番号グループ" width="720" height="1564" loading="lazy" decoding="async"><figcaption>図面番号グループ</figcaption></figure>
-      <figure class="gallery-item"><img src="images/diff_select.webp" alt="図面チェック選択" width="720" height="1564" loading="lazy" decoding="async"><figcaption>図面チェック選択</figcaption></figure>
-      <figure class="gallery-item"><img src="images/diff_result_aligned.webp" alt="図面差分結果" width="720" height="1564" loading="lazy" decoding="async"><figcaption>図面差分結果</figcaption></figure>
+      <figure class="gallery-item"><img src="images/home_hero.webp" alt="ホーム画面（マイホームのカード・スケジュールとカウントダウン・機能のボタン）" width="720" height="1565" loading="lazy" decoding="async"><figcaption>ホーム</figcaption></figure>
+      <figure class="gallery-item"><img src="images/home_living.webp" alt="ホーム画面（暮らしモード）" width="720" height="1565" loading="lazy" decoding="async"><figcaption>ホーム（暮らしモード）</figcaption></figure>
+      <figure class="gallery-item"><img src="images/import_preview_list.webp" alt="PDF取り込み" width="720" height="1565" loading="lazy" decoding="async"><figcaption>PDF取り込み</figcaption></figure>
+      <figure class="gallery-item"><img src="images/doc_list.webp" alt="ドキュメント一覧" width="720" height="1565" loading="lazy" decoding="async"><figcaption>ドキュメント一覧</figcaption></figure>
+      <figure class="gallery-item"><img src="images/doc_group.webp" alt="図面番号グループ" width="720" height="1565" loading="lazy" decoding="async"><figcaption>図面番号グループ</figcaption></figure>
+      <figure class="gallery-item"><img src="images/diff_select.webp" alt="図面チェック選択" width="720" height="1565" loading="lazy" decoding="async"><figcaption>図面チェック選択</figcaption></figure>
+      <figure class="gallery-item"><img src="images/diff_result_aligned.webp" alt="図面差分結果" width="720" height="1565" loading="lazy" decoding="async"><figcaption>図面差分結果</figcaption></figure>
       <figure class="gallery-item"><img src="images/diff_align.webp" alt="位置合わせ" width="720" height="1564" loading="lazy" decoding="async"><figcaption>位置合わせ</figcaption></figure>
-      <figure class="gallery-item"><img src="images/estimate_list.webp" alt="見積り管理" width="720" height="1564" loading="lazy" decoding="async"><figcaption>見積り管理</figcaption></figure>
-      <figure class="gallery-item"><img src="images/estimate_detail.webp" alt="見積り詳細" width="720" height="1564" loading="lazy" decoding="async"><figcaption>見積り詳細</figcaption></figure>
+      <figure class="gallery-item"><img src="images/estimate_list.webp" alt="見積り管理" width="720" height="1565" loading="lazy" decoding="async"><figcaption>見積り管理</figcaption></figure>
+      <figure class="gallery-item"><img src="images/estimate_detail.webp" alt="見積り詳細" width="720" height="1565" loading="lazy" decoding="async"><figcaption>見積り詳細</figcaption></figure>
       <figure class="gallery-item"><img src="images/estimate_diff.webp" alt="見積り比較" width="720" height="1564" loading="lazy" decoding="async"><figcaption>見積り2版比較</figcaption></figure>
       <figure class="gallery-item"><img src="images/estimate_trend.webp" alt="見積り推移表" width="720" height="1564" loading="lazy" decoding="async"><figcaption>見積り推移表</figcaption></figure>
-      <figure class="gallery-item"><img src="images/spec_diff.webp" alt="仕様書2版比較" width="720" height="1564" loading="lazy" decoding="async"><figcaption>仕様書2版比較</figcaption></figure>
-      <figure class="gallery-item"><img src="images/memo_list.webp" alt="ウチメモ+ 一覧" width="720" height="1564" loading="lazy" decoding="async"><figcaption>ウチメモ+ 一覧</figcaption></figure>
-      <figure class="gallery-item"><img src="images/memo_on_diff.webp" alt="図面上メモ" width="720" height="1564" loading="lazy" decoding="async"><figcaption>図面上のピンメモ</figcaption></figure>
-      <figure class="gallery-item"><img src="images/memo_on_estimate.webp" alt="見積り上メモ" width="720" height="1564" loading="lazy" decoding="async"><figcaption>見積り項目メモ</figcaption></figure>
-      <figure class="gallery-item"><img src="images/bookmark_list.webp" alt="ブックマーク一覧" width="720" height="1564" loading="lazy" decoding="async"><figcaption>ブックマーク</figcaption></figure>
+      <figure class="gallery-item"><img src="images/spec_diff.webp" alt="仕様書2版比較" width="720" height="1565" loading="lazy" decoding="async"><figcaption>仕様書2版比較</figcaption></figure>
+      <figure class="gallery-item"><img src="images/meeting_notes_list.webp" alt="打ち合わせ連絡帳の確認事項の一覧" width="720" height="1565" loading="lazy" decoding="async"><figcaption>打ち合わせ連絡帳</figcaption></figure>
+      <figure class="gallery-item"><img src="images/meeting_notes_drawing_pins.webp" alt="図面の上に並んだ確認事項の印" width="720" height="1565" loading="lazy" decoding="async"><figcaption>図面の上の確認事項</figcaption></figure>
+      <figure class="gallery-item"><img src="images/meeting_notes_row_mark.webp" alt="見積りの項目に付いた確認事項の印" width="720" height="1565" loading="lazy" decoding="async"><figcaption>見積りの項目の確認事項</figcaption></figure>
+      <figure class="gallery-item"><img src="images/bookmark_list.webp" alt="ブックマーク一覧" width="720" height="1565" loading="lazy" decoding="async"><figcaption>ブックマーク</figcaption></figure>
       <figure class="gallery-item"><img src="images/schedule_timeline.webp" alt="スケジュールタイムライン" width="720" height="1564" loading="lazy" decoding="async"><figcaption>スケジュール</figcaption></figure>
       <figure class="gallery-item"><img src="images/electricity_monthly.webp" alt="でんき通信簿 月次レポート" width="720" height="1564" loading="lazy" decoding="async"><figcaption>でんき通信簿</figcaption></figure>
       <figure class="gallery-item"><img src="images/maintenance_list.webp" alt="お手入れ当番表" width="720" height="1564" loading="lazy" decoding="async"><figcaption>お手入れ当番表</figcaption></figure>
-      <figure class="gallery-item"><img src="images/settings.webp" alt="設定" width="720" height="1564" loading="lazy" decoding="async"><figcaption>設定</figcaption></figure>
+      <figure class="gallery-item"><img src="images/settings.webp" alt="設定" width="720" height="1565" loading="lazy" decoding="async"><figcaption>設定</figcaption></figure>
     </div>
     <p style="margin-top:32px;text-align:center">
       <a href="manual.html" style="display:inline-block;padding:14px 32px;background:var(--brand);color:#fff;border-radius:10px;font-weight:600;text-decoration:none">📖 詳しい使い方をマニュアルで見る →</a>
@@ -971,7 +1162,7 @@
         <h3>取り込む</h3>
         <p>図面番号と種別を自動で検出し、図面番号ごとに整理して保管。</p>
         </div>
-        <img src="images/doc_list.webp" alt="取り込んだ書類が図面番号ごとに並んだドキュメント一覧" width="720" height="1564" loading="lazy" decoding="async">
+        <img src="images/doc_list.webp" alt="取り込んだ書類が図面番号ごとに並んだドキュメント一覧" width="720" height="1565" loading="lazy" decoding="async">
       </div>
       <div class="step">
         <div class="step-text">
@@ -979,7 +1170,7 @@
         <h3>比べる</h3>
         <p>旧と新の版を選んで「比較する」。変わった場所が赤と青に。</p>
         </div>
-        <img src="images/diff_result_aligned.webp" alt="図面差分の結果画面（赤＝削除・青＝追加）" width="720" height="1564" loading="lazy" decoding="async">
+        <img src="images/diff_result_aligned.webp" alt="図面差分の結果画面（赤＝削除・青＝追加）" width="720" height="1565" loading="lazy" decoding="async">
       </div>
     </div>
     <p class="steps-note">スマホ内やクラウドにある PDF をまとめて取り込むこともできます。</p>
@@ -1028,8 +1219,13 @@
       </details>
 
       <details class="faq-item">
+        <summary>Q. ウチメモ+ のメモはどうなりましたか？</summary>
+        <p class="faq-a">ウチメモ+ のメモは、2.0 から打ち合わせ連絡帳の「メモ」に移りました。今までのメモは、そのまま見られます。図面チェックの画面で長押しして付けたメモは、図面の近い位置に移り、「位置を確認してください」と表示されます。移ったメモの見かたは、マニュアルの<a href="manual.html#meeting-notes-from-uchimemo">「ウチメモ+ から移ったメモ」</a>にまとめています。</p>
+      </details>
+
+      <details class="faq-item">
         <summary>Q. 家族とデータを共有できますか？</summary>
-        <p class="faq-a">このアプリが自動的にデータを共有することはありません。ただし、図面の画像や比較結果の書き出し、バックアップファイルの受け渡しなど、ご自身の操作で家族に共有することはできます。</p>
+        <p class="faq-a">お手入れ当番表は「家族と共有」で、家族と同じ画面で使えます（はじめるにはプレミアムが必要です。招待された家族は無料で参加できます）。図面・見積り・打ち合わせ連絡帳・図面自由帳などのデータは共有されません。図面の画像や比較結果の書き出し、議題の PDF、バックアップファイルの受け渡しなど、ご自身の操作で家族に共有することはできます。「家族と共有」を使っている場合は、共有しているすべての端末でアプリを更新してください（前のバージョンのアプリでは、新しく追加した「◯日ごと」の周期が正しく表示されません）。</p>
       </details>
 
       <details class="faq-item">
@@ -1043,8 +1239,13 @@
       </details>
 
       <details class="faq-item">
+        <summary>Q. 2.0 に更新したら、でんき通信簿の過去の金額が変わりました。</summary>
+        <p class="faq-a">2.0 では、過去の月をその時期の料金表で計算し直すため、前のバージョンと金額が変わることがあります。料金プランをプリセットにすると、料金の改定が自動で届きます（単価を自分で入力したプランは、料金の改定を自分で入力します）。でんき通信簿の「クラス」に提出した月の数字が変わったときは、でんき通信簿に案内が出て、そこから今の数字で提出し直せます。</p>
+      </details>
+
+      <details class="faq-item">
         <summary>Q. 無料ですか？</summary>
-        <p class="faq-a">無料です。画面の下部に広告が表示されますが、ほとんどの機能を制限なくお使いいただけます。11月1日から、無料版では新しい図面番号を保存するときに古い図面番号との入れ替えが必要になります（保存している図面番号が 3 件より少ないうちは、入れ替えなしで保存できます）。買い切りのプレミアムでは、広告の非表示と図面番号の件数の制限なしの保存に加えて、お手入れ当番表の「家族と共有」をはじめられます（招待された家族は無料で参加できます）。</p>
+        <p class="faq-a">無料です。画面の下部に広告が表示されますが、ほとんどの機能を制限なくお使いいただけます。無料版では、新しい図面番号を保存するときに古い図面番号との入れ替えが必要になる場合があります（保存している図面番号が 3 件より少ないうちは、入れ替えなしで保存できます）。図面自由帳は 1 冊まで作れます。買い切りのプレミアムでは、図面番号を件数の制限なく保存でき、図面自由帳を冊数の制限なく作れます。さらに、お手入れ当番表の「家族と共有」をはじめられ（招待された家族は無料で参加できます）、広告も表示されなくなります。</p>
       </details>
 
       <details class="faq-item">
@@ -1053,8 +1254,8 @@
       </details>
 
       <details class="faq-item">
-        <summary>Q. iPadでも使えますか？</summary>
-        <p class="faq-a">現在はiPhone・Androidスマートフォン向けに最適化しています。iPadでも動作しますが、画面レイアウトはスマートフォン向けです。お手入れ当番表のホームウィジェットは、iPad の大きなサイズにも対応しています。</p>
+        <summary>Q. iPad・タブレットでも使えますか？</summary>
+        <p class="faq-a">はい。iPad や Android タブレットの大きな画面では、自動でタブレット向けの表示になります。左のメニューで機能を切り替えられ、見積り管理・仕様書チェック・ドキュメント管理・打ち合わせ連絡帳では、一覧と中身を左右に並べて見られます。画面を分割して幅が狭くなると、スマートフォンと同じ表示になります。お手入れ当番表のホームウィジェットは、iPad の大きなサイズにも対応しています。</p>
       </details>
 
     </div>
@@ -1096,8 +1297,29 @@
   <div class="section-inner">
     <h2 class="section-title">What's New</h2>
     <div style="max-width:720px;margin:0 auto">
+      <div class="release-card" id="v2-0-0">
+        <h3>v2.0.0 — 打ち合わせ連絡帳 / 図面自由帳 / ホーム / タブレット / でんき通信簿 <span class="tag-new">NEW</span></h3>
+        <p class="release-date"><time datetime="2026-12-13">2026年12月13日</time></p>
+        <ul>
+          <li><strong>打ち合わせ連絡帳</strong> — 直してほしい所や、図面チェックで見つけた「知らないうちに変わっていた所」を、図面の位置とあわせて確認事項として登録できます。打ち合わせごとに議題が自動で集まり、新しい版の図面で、決まったことが反映されたかを確認して完了にできます → <a href="manual.html#meeting-notes">くわしくはこちら</a>・<a href="/guide/meeting-requests/">解説記事を読む</a></li>
+          <li><strong>打ち合わせ連絡帳: 今までのメモ</strong> — 今までのウチメモ+ のメモは、アプリを更新すると打ち合わせ連絡帳の「メモ」に移ります → <a href="manual.html#meeting-notes-from-uchimemo">くわしくはこちら</a></li>
+          <li><strong>図面自由帳</strong> — 図面の PDF に、測った寸法・家具の置き場所・メモを書き込み、名前を付けて保存できます。新しい版の図面が届いたら、書き込みを新しい版へ移せます。無料版では 1 冊まで、プレミアムでは冊数の制限なく作れます → <a href="manual.html#annotated-drawings">くわしくはこちら</a></li>
+          <li><strong>ホーム</strong> — ホームの見た目が新しくなりました。カードとボタンを好きな場所へ移動できます → <a href="manual.html#home-edit">くわしくはこちら</a></li>
+          <li><strong>タブレット</strong> — iPad や Android タブレットの大きな画面では、左のメニューと、一覧と中身を左右に並べた表示になります。お手入れ当番表・でんき通信簿・マイページ・PDF の取り込みも、大きな画面に合わせた配置で表示します → <a href="manual.html#tablet">くわしくはこちら</a></li>
+          <li><strong>でんき通信簿: 料金プラン</strong> — 料金プランを作り直しました。従量電灯などのプランや、一条でんき・楽天でんき・オクトパスエナジーも、プリセットから選べるようになりました。プリセットの料金プランは、料金の改定を自動で反映します。前のバージョンで料金プランを設定していたときは、自分で入力したプランをプリセットに入れ替えるか、今のまま使うかを選べます → <a href="manual.html#electricity-plan">くわしくはこちら</a></li>
+          <li><strong>でんき通信簿: 過去の月の金額</strong> — 過去の月はその時期の料金表で計算し直すため、前のバージョンと金額が変わることがあります → <a href="manual.html#electricity-renewal">くわしくはこちら</a></li>
+          <li><strong>でんき通信簿: クラス</strong> — クラスに提出した月の金額が変わったときは、今の数字で提出し直す案内が出ます → <a href="manual.html#electricity-class-settings">くわしくはこちら</a></li>
+          <li><strong>でんき通信簿: 仮の金額</strong> — 燃料費調整などの単価がまだ届いていない月は、前の月の単価で仮に計算し、金額に「（仮）」が付きます。単価が届くと確定します → <a href="manual.html#electricity-provisional">くわしくはこちら</a></li>
+          <li><strong>でんき通信簿: 1 年ごとに単価が決まるプラン</strong> — 1 年が過ぎると「適用期間（1年）が過ぎました」の案内が出ます。次の 1 年の単価を入力するか、ほかのプランに変更できます → <a href="manual.html#electricity-plan-fixed-term">くわしくはこちら</a></li>
+          <li><strong>お手入れ当番表</strong> — 周期を「日」単位で設定できます（例：3日ごと） → <a href="manual.html#maintenance-edit">くわしくはこちら</a></li>
+          <li><strong>ウィジェット</strong> — カウントダウンのウィジェットは、アプリを開かなくても、日付が変わると日数が進みます（アップデートのあとに一度アプリを開いてください。切り替わりは 0 時から少し遅れることがあります） → <a href="manual.html#widget-add">くわしくはこちら</a></li>
+          <li>その他の改善・不具合修正など</li>
+        </ul>
+      </div>
+      <details class="release-history">
+        <summary>過去のリリースを表示…</summary>
       <div class="release-card" id="v1-16-0">
-        <h3>v1.16.0 — 図面チェックの位置合わせと差分の表示 <span class="tag-new">NEW</span></h3>
+        <h3>v1.16.0 — 図面チェックの位置合わせと差分の表示</h3>
         <p class="release-date"><time datetime="2026-10-18">2026年10月18日</time></p>
         <ul>
           <li><strong>図面チェック: 位置合わせ</strong> — 「ピタッと合わせる」が前より広い範囲を探すようになり、ずれの大きい図も合わせやすくなりました。位置合わせを初めて開いたページでは、自動で 1 回合わせます。位置合わせの画面では、両方にある線を灰色にして、旧だけ（赤）・新だけ（青）の線を見分けやすくしました → <a href="manual.html#alignment">くわしくはこちら</a></li>
@@ -1106,13 +1328,11 @@
           <li><strong>図面チェック: 差分の計算</strong> — 差分の計算が速くなりました</li>
         </ul>
       </div>
-      <details class="release-history">
-        <summary>過去のリリースを表示…</summary>
       <div class="release-card" id="v1-15-0">
         <h3>v1.15.0 — でんき通信簿「クラス」/ お手入れ当番表のウィジェット</h3>
         <p class="release-date"><time datetime="2026-10-10">2026年10月10日</time></p>
         <ul>
-          <li><strong>でんき通信簿: 「クラス」</strong> — 月の数字をクラスに提出すると、発電量や電気代などが、提出した家の中で上位何%かが「クラスの通信簿」で分かります。比較対象は、すべての家・同じ断熱地域・同じ売電単価から選べます。坪・kW あたりの数字や、月・年・歴代ベストでも見られます。提出するかどうかは自分で選べて、提出する前に送る数字を画面で確かめられます → <a href="manual.html#electricity-class">くわしくはこちら</a></li>
+          <li><strong>でんき通信簿: 「クラス」</strong> — 月の数字をクラスに提出すると、発電量や電気代などが、提出した家の中で上位何%かが「クラスの通信簿」で分かります。比較対象は、すべての家・同じ断熱地域・同じ売電単価から選べます。坪・kW あたりの数字や、月・年・歴代ベストでも見られます。提出するかどうかは自分で選べて、提出する前に送る数字を画面で確認できます → <a href="manual.html#electricity-class">くわしくはこちら</a></li>
           <li><strong>お手入れ当番表: ホームウィジェット</strong> — 今すぐ・もうすぐのお手入れと、残りわずかの消耗品を、端末のホーム画面に表示できます。スマホのほか、iPad や Android タブレットの大きなサイズにも対応しています。タップするとお手入れ当番表が開きます → <a href="manual.html#widget-maintenance">くわしくはこちら</a></li>
           <li><strong>お手入れ当番表: 「在庫わずか」の数え方</strong> — ダッシュボードの「在庫わずか」を、残りわずかになった消耗品の数で数えるようにしました（同じ消耗品を複数のお手入れで使っていても 1 つと数えます）</li>
           <li><strong>でんき通信簿: 「買電ゼロ日数」の数え方</strong> — 1 時間あたり 0.01 kWh 以下のわずかな買電は数えないようにしました</li>
@@ -1148,7 +1368,7 @@
               <li><strong>通知の範囲</strong> — この端末に届く通知を「すべての項目」「自分の担当だけ」「通知しない」から選べます（端末ごとの設定）。家族の誰かがお手入れの予定を変えた日は、その日の夜にまとめて1通お知らせします。メンバーの参加・退出もお知らせします</li>
             </ul>
           </li>
-          <li><strong>プレミアムの案内ページ</strong> — 設定の「プレミアムでできること」から、内容と価格を確かめたうえで購入できるようになりました（買い切りです）</li>
+          <li><strong>プレミアムの案内ページ</strong> — 設定の「プレミアムでできること」から、内容と価格を確認したうえで購入できるようになりました（買い切りです）</li>
           <li><strong>不具合の修正</strong> — タブレット（iPad など）で図面チェックの画面を横向きにすると表示が消える問題を修正しました</li>
         </ul>
       </div>
@@ -1446,6 +1666,29 @@
   }
   reveal();
   window.addEventListener('hashchange', reveal);
+})();
+(function(){
+  // 2.0 で増えた 5 つの動く絵: preload なし・data-src は画面に入ったときに初めて読む
+  var clips = document.querySelectorAll('video.v2-clip[data-src]');
+  if(!clips.length || !('IntersectionObserver' in window)) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce) return;
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      var v = e.target;
+      if(e.isIntersecting){
+        if(!v.getAttribute('src')){
+          v.muted = true;
+          v.setAttribute('src', v.getAttribute('data-src'));
+        }
+        var p = v.play();
+        if(p && p.catch) p.catch(function(){});
+      } else if(v.getAttribute('src')){
+        v.pause();
+      }
+    });
+  }, {threshold: 0.35});
+  clips.forEach(function(v){ io.observe(v); });
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "73d5f13377704e23a17468d3ed2185f7"}'></script><!-- End Cloudflare Web Analytics -->
