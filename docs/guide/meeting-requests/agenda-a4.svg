@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" width="360" height="400" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif">
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="7" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2F6EA5"/></marker>
+  </defs>
+  <ellipse cx="180" cy="204" rx="176" ry="192" fill="#E3EEF8"/>
+
+  <!-- A4 の紙 -->
+  <g transform="rotate(-2 150 205) translate(-22 0)">
+    <rect x="40" y="22" width="262" height="368" rx="8" fill="#fff" stroke="#C9D6E3" stroke-width="2"/>
+    <rect x="58" y="36" width="34" height="18" rx="4" fill="#EEF2F6"/>
+    <text x="75" y="49" font-size="10.5" font-weight="700" fill="#5B6B7B" text-anchor="middle">A4</text>
+    <text x="171" y="80" font-size="15" font-weight="800" fill="#1F2A36" text-anchor="middle">第 3 回 打ち合わせの議題</text>
+    <path d="M58 92 H284" stroke="#C9D6E3" stroke-width="2"/>
+
+    <!-- これから決めること -->
+    <rect x="58" y="104" width="226" height="22" rx="6" fill="#E3EEF8"/>
+    <text x="68" y="120" font-size="12" font-weight="800" fill="#2F6EA5">これから決めること</text>
+    <rect x="62" y="134" width="34" height="26" rx="3" fill="#fff" stroke="#9AA8B6" stroke-width="1.5"/>
+    <path d="M66 152 H92 M79 138 V156" stroke="#C3CCD6" stroke-width="1.5"/>
+    <circle cx="86" cy="146" r="7" fill="none" stroke="#E5484D" stroke-width="2"/>
+    <rect x="104" y="138" width="130" height="8" rx="4" fill="#D5DDE5"/>
+    <rect x="104" y="151" width="90" height="7" rx="3.5" fill="#E6ECF2"/>
+    <rect x="62" y="168" width="34" height="26" rx="3" fill="#fff" stroke="#9AA8B6" stroke-width="1.5"/>
+    <path d="M66 176 H92 M74 172 V190" stroke="#C3CCD6" stroke-width="1.5"/>
+    <circle cx="80" cy="184" r="7" fill="none" stroke="#E5484D" stroke-width="2"/>
+    <rect x="104" y="172" width="150" height="8" rx="4" fill="#D5DDE5"/>
+    <rect x="104" y="185" width="70" height="7" rx="3.5" fill="#E6ECF2"/>
+
+    <!-- 前の回からの持ち越し -->
+    <rect x="58" y="210" width="226" height="22" rx="6" fill="#FDF0EA"/>
+    <text x="68" y="226" font-size="12" font-weight="800" fill="#C0582F">前の回からの持ち越し</text>
+    <rect x="62" y="240" width="34" height="26" rx="3" fill="#fff" stroke="#9AA8B6" stroke-width="1.5"/>
+    <path d="M66 258 H92 M84 244 V262" stroke="#C3CCD6" stroke-width="1.5"/>
+    <circle cx="74" cy="250" r="7" fill="none" stroke="#E5484D" stroke-width="2"/>
+    <rect x="104" y="244" width="120" height="8" rx="4" fill="#D5DDE5"/>
+    <rect x="104" y="257" width="84" height="7" rx="3.5" fill="#E6ECF2"/>
+
+    <!-- 決まったことの確認 -->
+    <rect x="58" y="282" width="226" height="22" rx="6" fill="#E8F3E9"/>
+    <text x="68" y="298" font-size="12" font-weight="800" fill="#2E7D32">決まったことの確認</text>
+    <circle cx="72" cy="322" r="6" fill="none" stroke="#2E7D32" stroke-width="2.4"/>
+    <rect x="86" y="317" width="140" height="8" rx="4" fill="#D5DDE5"/>
+    <rect x="86" y="331" width="100" height="7" rx="3.5" fill="#E6ECF2"/>
+    <circle cx="72" cy="356" r="6" fill="none" stroke="#2E7D32" stroke-width="2.4"/>
+    <rect x="86" y="351" width="120" height="8" rx="4" fill="#D5DDE5"/>
+  </g>
+
+  <!-- 先に渡す -->
+  <path d="M286 300 C322 300 336 270 330 238" fill="none" stroke="#2F6EA5" stroke-width="4" stroke-linecap="round" marker-end="url(#ab)"/>
+  <rect x="290" y="186" width="68" height="44" rx="12" fill="#2F6EA5"/>
+  <text x="324" y="204" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">担当者へ</text>
+  <text x="324" y="221" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">先に渡す</text>
+</svg>
