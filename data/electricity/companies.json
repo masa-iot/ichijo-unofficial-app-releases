@@ -82,6 +82,168 @@
       "isMarketAdjustmentIncluded": false,
       "note": "",
       "deprecatedAt": null
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "name": "楽天でんき（北海道）",
+      "area": "北海道",
+      "url": "https://energy.rakuten.co.jp/electricity/fee/plan_s/",
+      "isMarketAdjustmentIncluded": true,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "name": "楽天でんき（東北）",
+      "area": "東北",
+      "url": "https://energy.rakuten.co.jp/electricity/fee/plan_s/",
+      "isMarketAdjustmentIncluded": true,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "name": "楽天でんき（東京）",
+      "area": "東京",
+      "url": "https://energy.rakuten.co.jp/electricity/fee/plan_s/",
+      "isMarketAdjustmentIncluded": true,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "name": "楽天でんき（中部）",
+      "area": "中部",
+      "url": "https://energy.rakuten.co.jp/electricity/fee/plan_s/",
+      "isMarketAdjustmentIncluded": true,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "name": "楽天でんき（北陸）",
+      "area": "北陸",
+      "url": "https://energy.rakuten.co.jp/electricity/fee/plan_s/",
+      "isMarketAdjustmentIncluded": true,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "name": "楽天でんき（関西）",
+      "area": "関西",
+      "url": "https://energy.rakuten.co.jp/electricity/fee/plan_s/",
+      "isMarketAdjustmentIncluded": true,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "name": "楽天でんき（中国）",
+      "area": "中国",
+      "url": "https://energy.rakuten.co.jp/electricity/fee/plan_s/",
+      "isMarketAdjustmentIncluded": true,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "name": "楽天でんき（四国）",
+      "area": "四国",
+      "url": "https://energy.rakuten.co.jp/electricity/fee/plan_s/",
+      "isMarketAdjustmentIncluded": true,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "name": "楽天でんき（九州）",
+      "area": "九州",
+      "url": "https://energy.rakuten.co.jp/electricity/fee/plan_s/",
+      "isMarketAdjustmentIncluded": true,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "name": "オクトパスエナジー（北海道）",
+      "area": "北海道",
+      "url": "https://octopusenergy.co.jp/terms",
+      "isMarketAdjustmentIncluded": false,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "name": "オクトパスエナジー（東北）",
+      "area": "東北",
+      "url": "https://octopusenergy.co.jp/terms",
+      "isMarketAdjustmentIncluded": false,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "name": "オクトパスエナジー（東京）",
+      "area": "東京",
+      "url": "https://octopusenergy.co.jp/terms",
+      "isMarketAdjustmentIncluded": false,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "name": "オクトパスエナジー（中部）",
+      "area": "中部",
+      "url": "https://octopusenergy.co.jp/terms",
+      "isMarketAdjustmentIncluded": false,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "name": "オクトパスエナジー（北陸）",
+      "area": "北陸",
+      "url": "https://octopusenergy.co.jp/terms",
+      "isMarketAdjustmentIncluded": false,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "name": "オクトパスエナジー（関西）",
+      "area": "関西",
+      "url": "https://octopusenergy.co.jp/terms",
+      "isMarketAdjustmentIncluded": false,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "name": "オクトパスエナジー（中国）",
+      "area": "中国",
+      "url": "https://octopusenergy.co.jp/terms",
+      "isMarketAdjustmentIncluded": false,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "name": "オクトパスエナジー（四国）",
+      "area": "四国",
+      "url": "https://octopusenergy.co.jp/terms",
+      "isMarketAdjustmentIncluded": false,
+      "note": "",
+      "deprecatedAt": null
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "name": "オクトパスエナジー（九州）",
+      "area": "九州",
+      "url": "https://octopusenergy.co.jp/terms",
+      "isMarketAdjustmentIncluded": false,
+      "note": "",
+      "deprecatedAt": null
     }
   ]
 }

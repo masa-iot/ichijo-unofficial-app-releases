@@ -1,12 +1,12 @@
 {
   "manifestVersion": 1,
-  "publishedAt": "2026-11-27T00:00:00Z",
+  "publishedAt": "2026-12-16T00:00:00Z",
   "minAppVersion": "1.3.0",
   "files": {
     "companies": {
       "path": "companies.json",
       "schemaVersion": 1,
-      "lastUpdated": "2026-04-25T00:00:00Z"
+      "lastUpdated": "2026-12-16T00:00:00Z"
     },
     "plans": {
       "path": "plans.json",
@@ -16,7 +16,7 @@
     "fuel_adjustments": {
       "path": "fuel_adjustments.json",
       "schemaVersion": 1,
-      "lastUpdated": "2026-11-27T00:00:00Z"
+      "lastUpdated": "2026-12-16T00:00:00Z"
     },
     "subsidies": {
       "path": "subsidies.json",
