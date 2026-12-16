@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-27",
+  "publishedAt": "2026-12-16",
   "items": [
     {
       "companyKey": "hepco",
@@ -4752,6 +4752,7422 @@
       "month": 1,
       "freeRate": 2.92,
       "regulatedRate": 1.94,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2021,
+      "month": 8,
+      "freeRate": -1.6,
+      "regulatedRate": -1.6,
+      "publishedAt": "2021-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2021,
+      "month": 9,
+      "freeRate": -1.28,
+      "regulatedRate": -1.28,
+      "publishedAt": "2021-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2021,
+      "month": 10,
+      "freeRate": -0.99,
+      "regulatedRate": -0.99,
+      "publishedAt": "2021-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2021,
+      "month": 11,
+      "freeRate": -0.59,
+      "regulatedRate": -0.59,
+      "publishedAt": "2021-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2021,
+      "month": 12,
+      "freeRate": -0.28,
+      "regulatedRate": -0.28,
+      "publishedAt": "2021-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 1,
+      "freeRate": 0.06,
+      "regulatedRate": 0.06,
+      "publishedAt": "2022-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 2,
+      "freeRate": 0.63,
+      "regulatedRate": 0.63,
+      "publishedAt": "2022-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 3,
+      "freeRate": 1.16,
+      "regulatedRate": 1.16,
+      "publishedAt": "2022-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 4,
+      "freeRate": 1.4,
+      "regulatedRate": 1.4,
+      "publishedAt": "2022-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 5,
+      "freeRate": 1.56,
+      "regulatedRate": 1.56,
+      "publishedAt": "2022-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 6,
+      "freeRate": 1.93,
+      "regulatedRate": 1.93,
+      "publishedAt": "2022-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 7,
+      "freeRate": 3.23,
+      "regulatedRate": 3.23,
+      "publishedAt": "2022-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 8,
+      "freeRate": 4.75,
+      "regulatedRate": 4.75,
+      "publishedAt": "2022-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 9,
+      "freeRate": 6.82,
+      "regulatedRate": 6.82,
+      "publishedAt": "2022-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 10,
+      "freeRate": 8.39,
+      "regulatedRate": 8.39,
+      "publishedAt": "2022-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 11,
+      "freeRate": 9.32,
+      "regulatedRate": 9.32,
+      "publishedAt": "2022-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2022,
+      "month": 12,
+      "freeRate": 13.76,
+      "regulatedRate": 13.76,
+      "publishedAt": "2022-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 1,
+      "freeRate": 14.15,
+      "regulatedRate": 14.15,
+      "publishedAt": "2023-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 2,
+      "freeRate": 7.83,
+      "regulatedRate": 7.83,
+      "publishedAt": "2023-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 3,
+      "freeRate": 3.15,
+      "regulatedRate": 3.15,
+      "publishedAt": "2023-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 10,
+      "freeRate": 1.88,
+      "regulatedRate": 1.88,
+      "publishedAt": "2023-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 0.14,
+      "regulatedRate": 0.14,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 0.24,
+      "regulatedRate": 0.24,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 0.03,
+      "regulatedRate": 0.03,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 0.79,
+      "regulatedRate": 0.79,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 0.48,
+      "regulatedRate": 0.48,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 1.4,
+      "regulatedRate": 1.4,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 1.42,
+      "regulatedRate": 1.42,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 0.12,
+      "regulatedRate": 0.12,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 0.61,
+      "regulatedRate": 0.61,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 0.69,
+      "regulatedRate": 0.69,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 1.06,
+      "regulatedRate": 1.06,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 0.72,
+      "regulatedRate": 0.72,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 1.66,
+      "regulatedRate": 1.66,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 1.45,
+      "regulatedRate": 1.45,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 1.46,
+      "regulatedRate": 1.46,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 1.11,
+      "regulatedRate": 1.11,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 8.24,
+      "regulatedRate": 8.24,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokkaido",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 14.74,
+      "regulatedRate": 14.74,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2021,
+      "month": 8,
+      "freeRate": -1.44,
+      "regulatedRate": -1.44,
+      "publishedAt": "2021-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2021,
+      "month": 9,
+      "freeRate": -1.04,
+      "regulatedRate": -1.04,
+      "publishedAt": "2021-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2021,
+      "month": 10,
+      "freeRate": -0.6,
+      "regulatedRate": -0.6,
+      "publishedAt": "2021-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2021,
+      "month": 11,
+      "freeRate": -0.11,
+      "regulatedRate": -0.11,
+      "publishedAt": "2021-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2021,
+      "month": 12,
+      "freeRate": 0.31,
+      "regulatedRate": 0.31,
+      "publishedAt": "2021-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 1,
+      "freeRate": 0.82,
+      "regulatedRate": 0.82,
+      "publishedAt": "2022-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 2,
+      "freeRate": 1.83,
+      "regulatedRate": 1.83,
+      "publishedAt": "2022-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 3,
+      "freeRate": 2.67,
+      "regulatedRate": 2.67,
+      "publishedAt": "2022-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 4,
+      "freeRate": 3.05,
+      "regulatedRate": 3.05,
+      "publishedAt": "2022-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 5,
+      "freeRate": 3.36,
+      "regulatedRate": 3.36,
+      "publishedAt": "2022-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 6,
+      "freeRate": 3.47,
+      "regulatedRate": 3.47,
+      "publishedAt": "2022-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 7,
+      "freeRate": 4.66,
+      "regulatedRate": 4.66,
+      "publishedAt": "2022-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 8,
+      "freeRate": 5.86,
+      "regulatedRate": 5.86,
+      "publishedAt": "2022-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 9,
+      "freeRate": 7.67,
+      "regulatedRate": 7.67,
+      "publishedAt": "2022-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 10,
+      "freeRate": 9.46,
+      "regulatedRate": 9.46,
+      "publishedAt": "2022-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 11,
+      "freeRate": 10.98,
+      "regulatedRate": 10.98,
+      "publishedAt": "2022-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2022,
+      "month": 12,
+      "freeRate": 13.53,
+      "regulatedRate": 13.53,
+      "publishedAt": "2022-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 1,
+      "freeRate": 14.39,
+      "regulatedRate": 14.39,
+      "publishedAt": "2023-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 2,
+      "freeRate": 7.47,
+      "regulatedRate": 7.47,
+      "publishedAt": "2023-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 3,
+      "freeRate": 3.08,
+      "regulatedRate": 3.08,
+      "publishedAt": "2023-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 10,
+      "freeRate": 1.13,
+      "regulatedRate": 1.13,
+      "publishedAt": "2023-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 0.74,
+      "regulatedRate": 0.74,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 1.44,
+      "regulatedRate": 1.44,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 1.64,
+      "regulatedRate": 1.64,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 0.89,
+      "regulatedRate": 0.89,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 0.72,
+      "regulatedRate": 0.72,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 1.4,
+      "regulatedRate": 1.4,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 1.73,
+      "regulatedRate": 1.73,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 1.52,
+      "regulatedRate": 1.52,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 2.52,
+      "regulatedRate": 2.52,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 5.48,
+      "regulatedRate": 5.48,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 2.95,
+      "regulatedRate": 2.95,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 4.79,
+      "regulatedRate": 4.79,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 12.09,
+      "regulatedRate": 12.09,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tohoku",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 14.81,
+      "regulatedRate": 14.81,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2021,
+      "month": 8,
+      "freeRate": -3.11,
+      "regulatedRate": -3.11,
+      "publishedAt": "2021-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2021,
+      "month": 9,
+      "freeRate": -2.58,
+      "regulatedRate": -2.58,
+      "publishedAt": "2021-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2021,
+      "month": 10,
+      "freeRate": -2.04,
+      "regulatedRate": -2.04,
+      "publishedAt": "2021-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2021,
+      "month": 11,
+      "freeRate": -1.53,
+      "regulatedRate": -1.53,
+      "publishedAt": "2021-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2021,
+      "month": 12,
+      "freeRate": -1.09,
+      "regulatedRate": -1.09,
+      "publishedAt": "2021-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 1,
+      "freeRate": -0.53,
+      "regulatedRate": -0.53,
+      "publishedAt": "2022-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 2,
+      "freeRate": 0.74,
+      "regulatedRate": 0.74,
+      "publishedAt": "2022-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 3,
+      "freeRate": 1.83,
+      "regulatedRate": 1.83,
+      "publishedAt": "2022-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 4,
+      "freeRate": 2.27,
+      "regulatedRate": 2.27,
+      "publishedAt": "2022-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 5,
+      "freeRate": 2.74,
+      "regulatedRate": 2.74,
+      "publishedAt": "2022-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 6,
+      "freeRate": 2.97,
+      "regulatedRate": 2.97,
+      "publishedAt": "2022-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 7,
+      "freeRate": 4.15,
+      "regulatedRate": 4.15,
+      "publishedAt": "2022-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 8,
+      "freeRate": 5.1,
+      "regulatedRate": 5.1,
+      "publishedAt": "2022-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 9,
+      "freeRate": 6.5,
+      "regulatedRate": 6.5,
+      "publishedAt": "2022-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 10,
+      "freeRate": 8.07,
+      "regulatedRate": 8.07,
+      "publishedAt": "2022-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 11,
+      "freeRate": 9.72,
+      "regulatedRate": 9.72,
+      "publishedAt": "2022-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2022,
+      "month": 12,
+      "freeRate": 13.94,
+      "regulatedRate": 13.94,
+      "publishedAt": "2022-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 1,
+      "freeRate": 14.43,
+      "regulatedRate": 14.43,
+      "publishedAt": "2023-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 2,
+      "freeRate": 7.52,
+      "regulatedRate": 7.52,
+      "publishedAt": "2023-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 3,
+      "freeRate": 3.27,
+      "regulatedRate": 3.27,
+      "publishedAt": "2023-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 10,
+      "freeRate": 1.85,
+      "regulatedRate": 1.85,
+      "publishedAt": "2023-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 11,
+      "freeRate": 0.44,
+      "regulatedRate": 0.44,
+      "publishedAt": "2023-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 3.54,
+      "regulatedRate": 3.54,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 2.99,
+      "regulatedRate": 2.99,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 2.07,
+      "regulatedRate": 2.07,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 2.42,
+      "regulatedRate": 2.42,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 2.56,
+      "regulatedRate": 2.56,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 1.28,
+      "regulatedRate": 1.28,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 1.01,
+      "regulatedRate": 1.01,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 0.83,
+      "regulatedRate": 0.83,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 1.75,
+      "regulatedRate": 1.75,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 0.97,
+      "regulatedRate": 0.97,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 0.23,
+      "regulatedRate": 0.23,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 0.07,
+      "regulatedRate": 0.07,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 1.52,
+      "regulatedRate": 1.52,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 7.77,
+      "regulatedRate": 7.77,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 5.51,
+      "regulatedRate": 5.51,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 7.71,
+      "regulatedRate": 7.71,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 7.55,
+      "regulatedRate": 7.55,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 9.06,
+      "regulatedRate": 9.06,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 11.86,
+      "regulatedRate": 11.86,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 15.42,
+      "regulatedRate": 15.42,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_tokyo",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 18.7,
+      "regulatedRate": 18.7,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2021,
+      "month": 8,
+      "freeRate": -4.45,
+      "regulatedRate": -4.45,
+      "publishedAt": "2021-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2021,
+      "month": 9,
+      "freeRate": -3.94,
+      "regulatedRate": -3.94,
+      "publishedAt": "2021-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2021,
+      "month": 10,
+      "freeRate": -3.38,
+      "regulatedRate": -3.38,
+      "publishedAt": "2021-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2021,
+      "month": 11,
+      "freeRate": -2.87,
+      "regulatedRate": -2.87,
+      "publishedAt": "2021-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2021,
+      "month": 12,
+      "freeRate": -2.38,
+      "regulatedRate": -2.38,
+      "publishedAt": "2021-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 1,
+      "freeRate": -1.79,
+      "regulatedRate": -1.79,
+      "publishedAt": "2022-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 2,
+      "freeRate": -0.44,
+      "regulatedRate": -0.44,
+      "publishedAt": "2022-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 3,
+      "freeRate": 0.68,
+      "regulatedRate": 0.68,
+      "publishedAt": "2022-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 4,
+      "freeRate": 1.17,
+      "regulatedRate": 1.17,
+      "publishedAt": "2022-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 5,
+      "freeRate": 1.61,
+      "regulatedRate": 1.61,
+      "publishedAt": "2022-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 6,
+      "freeRate": 1.77,
+      "regulatedRate": 1.77,
+      "publishedAt": "2022-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 7,
+      "freeRate": 2.77,
+      "regulatedRate": 2.77,
+      "publishedAt": "2022-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 8,
+      "freeRate": 3.66,
+      "regulatedRate": 3.66,
+      "publishedAt": "2022-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 9,
+      "freeRate": 5.06,
+      "regulatedRate": 5.06,
+      "publishedAt": "2022-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 10,
+      "freeRate": 6.76,
+      "regulatedRate": 6.76,
+      "publishedAt": "2022-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 11,
+      "freeRate": 8.6,
+      "regulatedRate": 8.6,
+      "publishedAt": "2022-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2022,
+      "month": 12,
+      "freeRate": 11.23,
+      "regulatedRate": 11.23,
+      "publishedAt": "2022-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 1,
+      "freeRate": 14.05,
+      "regulatedRate": 14.05,
+      "publishedAt": "2023-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 2,
+      "freeRate": 7.44,
+      "regulatedRate": 7.44,
+      "publishedAt": "2023-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 3,
+      "freeRate": 3.06,
+      "regulatedRate": 3.06,
+      "publishedAt": "2023-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 10,
+      "freeRate": 0.86,
+      "regulatedRate": 0.86,
+      "publishedAt": "2023-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 1.63,
+      "regulatedRate": 1.63,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 1.95,
+      "regulatedRate": 1.95,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 2.49,
+      "regulatedRate": 2.49,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 1.97,
+      "regulatedRate": 1.97,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 0.9,
+      "regulatedRate": 0.9,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 0.54,
+      "regulatedRate": 0.54,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 2.12,
+      "regulatedRate": 2.12,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 0.91,
+      "regulatedRate": 0.91,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 5.34,
+      "regulatedRate": 5.34,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 3.55,
+      "regulatedRate": 3.55,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 5.41,
+      "regulatedRate": 5.41,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 6.42,
+      "regulatedRate": 6.42,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 9.47,
+      "regulatedRate": 9.47,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 11.85,
+      "regulatedRate": 11.85,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 13.71,
+      "regulatedRate": 13.71,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chubu",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 18.7,
+      "regulatedRate": 18.7,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2021,
+      "month": 8,
+      "freeRate": 0.08,
+      "regulatedRate": 0.08,
+      "publishedAt": "2021-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2021,
+      "month": 9,
+      "freeRate": 0.29,
+      "regulatedRate": 0.29,
+      "publishedAt": "2021-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2021,
+      "month": 10,
+      "freeRate": 0.53,
+      "regulatedRate": 0.53,
+      "publishedAt": "2021-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2021,
+      "month": 11,
+      "freeRate": 0.87,
+      "regulatedRate": 0.87,
+      "publishedAt": "2021-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2021,
+      "month": 12,
+      "freeRate": 1.14,
+      "regulatedRate": 1.14,
+      "publishedAt": "2021-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 1,
+      "freeRate": 1.47,
+      "regulatedRate": 1.47,
+      "publishedAt": "2022-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 2,
+      "freeRate": 1.77,
+      "regulatedRate": 1.77,
+      "publishedAt": "2022-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 3,
+      "freeRate": 1.77,
+      "regulatedRate": 1.77,
+      "publishedAt": "2022-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 4,
+      "freeRate": 1.77,
+      "regulatedRate": 1.77,
+      "publishedAt": "2022-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 5,
+      "freeRate": 1.77,
+      "regulatedRate": 1.77,
+      "publishedAt": "2022-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 6,
+      "freeRate": 1.77,
+      "regulatedRate": 1.77,
+      "publishedAt": "2022-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 7,
+      "freeRate": 3.8,
+      "regulatedRate": 3.8,
+      "publishedAt": "2022-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 8,
+      "freeRate": 5.02,
+      "regulatedRate": 5.02,
+      "publishedAt": "2022-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 9,
+      "freeRate": 6.81,
+      "regulatedRate": 6.81,
+      "publishedAt": "2022-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 10,
+      "freeRate": 8.28,
+      "regulatedRate": 8.28,
+      "publishedAt": "2022-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 11,
+      "freeRate": 9.18,
+      "regulatedRate": 9.18,
+      "publishedAt": "2022-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2022,
+      "month": 12,
+      "freeRate": 7.27,
+      "regulatedRate": 7.27,
+      "publishedAt": "2022-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 1,
+      "freeRate": 12.11,
+      "regulatedRate": 12.11,
+      "publishedAt": "2023-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 2,
+      "freeRate": 7.15,
+      "regulatedRate": 7.15,
+      "publishedAt": "2023-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 3,
+      "freeRate": 2.55,
+      "regulatedRate": 2.55,
+      "publishedAt": "2023-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 7,
+      "freeRate": -0.68,
+      "regulatedRate": -0.68,
+      "publishedAt": "2023-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 10,
+      "freeRate": 0.11,
+      "regulatedRate": 0.11,
+      "publishedAt": "2023-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 0.02,
+      "regulatedRate": 0.02,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 1.09,
+      "regulatedRate": 1.09,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 2.26,
+      "regulatedRate": 2.26,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 0.61,
+      "regulatedRate": 0.61,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 1.61,
+      "regulatedRate": 1.61,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 0.41,
+      "regulatedRate": 0.41,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 0.25,
+      "regulatedRate": 0.25,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 1.03,
+      "regulatedRate": 1.03,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 1.03,
+      "regulatedRate": 1.03,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 4.69,
+      "regulatedRate": 4.69,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 7.99,
+      "regulatedRate": 7.99,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 4.27,
+      "regulatedRate": 4.27,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 7.37,
+      "regulatedRate": 7.37,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_hokuriku",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 16.07,
+      "regulatedRate": 16.07,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2021,
+      "month": 8,
+      "freeRate": -0.58,
+      "regulatedRate": -0.58,
+      "publishedAt": "2021-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2021,
+      "month": 9,
+      "freeRate": -0.25,
+      "regulatedRate": -0.25,
+      "publishedAt": "2021-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2021,
+      "month": 10,
+      "freeRate": 0.1,
+      "regulatedRate": 0.1,
+      "publishedAt": "2021-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2021,
+      "month": 11,
+      "freeRate": 0.45,
+      "regulatedRate": 0.45,
+      "publishedAt": "2021-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2021,
+      "month": 12,
+      "freeRate": 0.79,
+      "regulatedRate": 0.79,
+      "publishedAt": "2021-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 1,
+      "freeRate": 1.2,
+      "regulatedRate": 1.2,
+      "publishedAt": "2022-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 2,
+      "freeRate": 2.03,
+      "regulatedRate": 2.03,
+      "publishedAt": "2022-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 3,
+      "freeRate": 2.24,
+      "regulatedRate": 2.24,
+      "publishedAt": "2022-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 4,
+      "freeRate": 2.24,
+      "regulatedRate": 2.24,
+      "publishedAt": "2022-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 5,
+      "freeRate": 2.24,
+      "regulatedRate": 2.24,
+      "publishedAt": "2022-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 6,
+      "freeRate": 2.24,
+      "regulatedRate": 2.24,
+      "publishedAt": "2022-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 7,
+      "freeRate": 4.13,
+      "regulatedRate": 4.13,
+      "publishedAt": "2022-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 8,
+      "freeRate": 4.9,
+      "regulatedRate": 4.9,
+      "publishedAt": "2022-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 9,
+      "freeRate": 6.14,
+      "regulatedRate": 6.14,
+      "publishedAt": "2022-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 10,
+      "freeRate": 7.47,
+      "regulatedRate": 7.47,
+      "publishedAt": "2022-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 11,
+      "freeRate": 8.71,
+      "regulatedRate": 8.71,
+      "publishedAt": "2022-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2022,
+      "month": 12,
+      "freeRate": 7.27,
+      "regulatedRate": 7.27,
+      "publishedAt": "2022-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 1,
+      "freeRate": 12.11,
+      "regulatedRate": 12.11,
+      "publishedAt": "2023-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 2,
+      "freeRate": 7.13,
+      "regulatedRate": 7.13,
+      "publishedAt": "2023-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 3,
+      "freeRate": 2.55,
+      "regulatedRate": 2.55,
+      "publishedAt": "2023-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 7,
+      "freeRate": -0.91,
+      "regulatedRate": -0.91,
+      "publishedAt": "2023-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 0.02,
+      "regulatedRate": 0.02,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 1.09,
+      "regulatedRate": 1.09,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 2.26,
+      "regulatedRate": 2.26,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 0.04,
+      "regulatedRate": 0.04,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 1.61,
+      "regulatedRate": 1.61,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 0.41,
+      "regulatedRate": 0.41,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 0.13,
+      "regulatedRate": 0.13,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 1.03,
+      "regulatedRate": 1.03,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 0.97,
+      "regulatedRate": 0.97,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 4.61,
+      "regulatedRate": 4.61,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 6.85,
+      "regulatedRate": 6.85,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 3.8,
+      "regulatedRate": 3.8,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 7.15,
+      "regulatedRate": 7.15,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kansai",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 15.63,
+      "regulatedRate": 15.63,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2021,
+      "month": 8,
+      "freeRate": -0.74,
+      "regulatedRate": -0.74,
+      "publishedAt": "2021-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2021,
+      "month": 9,
+      "freeRate": -0.34,
+      "regulatedRate": -0.34,
+      "publishedAt": "2021-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2021,
+      "month": 10,
+      "freeRate": 0.07,
+      "regulatedRate": 0.07,
+      "publishedAt": "2021-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2021,
+      "month": 11,
+      "freeRate": 0.59,
+      "regulatedRate": 0.59,
+      "publishedAt": "2021-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2021,
+      "month": 12,
+      "freeRate": 1.05,
+      "regulatedRate": 1.05,
+      "publishedAt": "2021-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 1,
+      "freeRate": 1.59,
+      "regulatedRate": 1.59,
+      "publishedAt": "2022-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 2,
+      "freeRate": 2.52,
+      "regulatedRate": 2.52,
+      "publishedAt": "2022-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 3,
+      "freeRate": 3.19,
+      "regulatedRate": 3.19,
+      "publishedAt": "2022-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 4,
+      "freeRate": 3.19,
+      "regulatedRate": 3.19,
+      "publishedAt": "2022-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 5,
+      "freeRate": 3.19,
+      "regulatedRate": 3.19,
+      "publishedAt": "2022-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 6,
+      "freeRate": 3.19,
+      "regulatedRate": 3.19,
+      "publishedAt": "2022-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 7,
+      "freeRate": 5.46,
+      "regulatedRate": 5.46,
+      "publishedAt": "2022-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 8,
+      "freeRate": 7.03,
+      "regulatedRate": 7.03,
+      "publishedAt": "2022-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 9,
+      "freeRate": 9.43,
+      "regulatedRate": 9.43,
+      "publishedAt": "2022-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 10,
+      "freeRate": 11.56,
+      "regulatedRate": 11.56,
+      "publishedAt": "2022-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 11,
+      "freeRate": 13.11,
+      "regulatedRate": 13.11,
+      "publishedAt": "2022-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2022,
+      "month": 12,
+      "freeRate": 7.1,
+      "regulatedRate": 7.1,
+      "publishedAt": "2022-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 1,
+      "freeRate": 12.11,
+      "regulatedRate": 12.11,
+      "publishedAt": "2023-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 2,
+      "freeRate": 7.12,
+      "regulatedRate": 7.12,
+      "publishedAt": "2023-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 3,
+      "freeRate": 2.55,
+      "regulatedRate": 2.55,
+      "publishedAt": "2023-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 7,
+      "freeRate": -0.92,
+      "regulatedRate": -0.92,
+      "publishedAt": "2023-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 0.02,
+      "regulatedRate": 0.02,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 1.08,
+      "regulatedRate": 1.08,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 2.24,
+      "regulatedRate": 2.24,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 0.04,
+      "regulatedRate": 0.04,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 1.56,
+      "regulatedRate": 1.56,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 3.5,
+      "regulatedRate": 3.5,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 5.26,
+      "regulatedRate": 5.26,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 2.16,
+      "regulatedRate": 2.16,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 2.89,
+      "regulatedRate": 2.89,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_chugoku",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 12.05,
+      "regulatedRate": 12.05,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2021,
+      "month": 8,
+      "freeRate": -0.61,
+      "regulatedRate": -0.61,
+      "publishedAt": "2021-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2021,
+      "month": 9,
+      "freeRate": -0.31,
+      "regulatedRate": -0.31,
+      "publishedAt": "2021-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2021,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2021-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2021,
+      "month": 11,
+      "freeRate": 0.41,
+      "regulatedRate": 0.41,
+      "publishedAt": "2021-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2021,
+      "month": 12,
+      "freeRate": 0.76,
+      "regulatedRate": 0.76,
+      "publishedAt": "2021-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 1,
+      "freeRate": 1.16,
+      "regulatedRate": 1.16,
+      "publishedAt": "2022-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 2,
+      "freeRate": 1.82,
+      "regulatedRate": 1.82,
+      "publishedAt": "2022-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 3,
+      "freeRate": 2.35,
+      "regulatedRate": 2.35,
+      "publishedAt": "2022-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 4,
+      "freeRate": 2.55,
+      "regulatedRate": 2.55,
+      "publishedAt": "2022-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 5,
+      "freeRate": 2.55,
+      "regulatedRate": 2.55,
+      "publishedAt": "2022-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 6,
+      "freeRate": 2.55,
+      "regulatedRate": 2.55,
+      "publishedAt": "2022-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 7,
+      "freeRate": 4.12,
+      "regulatedRate": 4.12,
+      "publishedAt": "2022-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 8,
+      "freeRate": 5.51,
+      "regulatedRate": 5.51,
+      "publishedAt": "2022-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 9,
+      "freeRate": 7.57,
+      "regulatedRate": 7.57,
+      "publishedAt": "2022-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 10,
+      "freeRate": 9.31,
+      "regulatedRate": 9.31,
+      "publishedAt": "2022-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 11,
+      "freeRate": 10.47,
+      "regulatedRate": 10.47,
+      "publishedAt": "2022-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2022,
+      "month": 12,
+      "freeRate": 7.1,
+      "regulatedRate": 7.1,
+      "publishedAt": "2022-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 1,
+      "freeRate": 12.1,
+      "regulatedRate": 12.1,
+      "publishedAt": "2023-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 2,
+      "freeRate": 7.12,
+      "regulatedRate": 7.12,
+      "publishedAt": "2023-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 3,
+      "freeRate": 2.55,
+      "regulatedRate": 2.55,
+      "publishedAt": "2023-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 7,
+      "freeRate": -0.92,
+      "regulatedRate": -0.92,
+      "publishedAt": "2023-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 1.1,
+      "regulatedRate": 1.1,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 2.41,
+      "regulatedRate": 2.41,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 0.03,
+      "regulatedRate": 0.03,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 0.69,
+      "regulatedRate": 0.69,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 4.19,
+      "regulatedRate": 4.19,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_shikoku",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 11.12,
+      "regulatedRate": 11.12,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2021,
+      "month": 8,
+      "freeRate": -1.05,
+      "regulatedRate": -1.05,
+      "publishedAt": "2021-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2021,
+      "month": 9,
+      "freeRate": -0.82,
+      "regulatedRate": -0.82,
+      "publishedAt": "2021-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2021,
+      "month": 10,
+      "freeRate": -0.57,
+      "regulatedRate": -0.57,
+      "publishedAt": "2021-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2021,
+      "month": 11,
+      "freeRate": -0.28,
+      "regulatedRate": -0.28,
+      "publishedAt": "2021-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2021,
+      "month": 12,
+      "freeRate": -0.01,
+      "regulatedRate": -0.01,
+      "publishedAt": "2021-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 1,
+      "freeRate": 0.33,
+      "regulatedRate": 0.33,
+      "publishedAt": "2022-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 2,
+      "freeRate": 0.89,
+      "regulatedRate": 0.89,
+      "publishedAt": "2022-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 3,
+      "freeRate": 1.34,
+      "regulatedRate": 1.34,
+      "publishedAt": "2022-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 4,
+      "freeRate": 1.57,
+      "regulatedRate": 1.57,
+      "publishedAt": "2022-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 5,
+      "freeRate": 1.72,
+      "regulatedRate": 1.72,
+      "publishedAt": "2022-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 6,
+      "freeRate": 1.85,
+      "regulatedRate": 1.85,
+      "publishedAt": "2022-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 7,
+      "freeRate": 2.48,
+      "regulatedRate": 2.48,
+      "publishedAt": "2022-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 8,
+      "freeRate": 3.32,
+      "regulatedRate": 3.32,
+      "publishedAt": "2022-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 9,
+      "freeRate": 4.61,
+      "regulatedRate": 4.61,
+      "publishedAt": "2022-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 10,
+      "freeRate": 5.87,
+      "regulatedRate": 5.87,
+      "publishedAt": "2022-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 11,
+      "freeRate": 6.82,
+      "regulatedRate": 6.82,
+      "publishedAt": "2022-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2022,
+      "month": 12,
+      "freeRate": 0.81,
+      "regulatedRate": 0.81,
+      "publishedAt": "2022-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 1,
+      "freeRate": 8.03,
+      "regulatedRate": 8.03,
+      "publishedAt": "2023-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 2,
+      "freeRate": 4.99,
+      "regulatedRate": 4.99,
+      "publishedAt": "2023-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 3,
+      "freeRate": 0.33,
+      "regulatedRate": 0.33,
+      "publishedAt": "2023-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 6,
+      "freeRate": -0.11,
+      "regulatedRate": -0.11,
+      "publishedAt": "2023-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 7,
+      "freeRate": -1.08,
+      "regulatedRate": -1.08,
+      "publishedAt": "2023-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 1.32,
+      "regulatedRate": 1.32,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 0.0,
+      "regulatedRate": 0.0,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 2.61,
+      "regulatedRate": 2.61,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 4.15,
+      "regulatedRate": 4.15,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 1.17,
+      "regulatedRate": 1.17,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 2.28,
+      "regulatedRate": 2.28,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "rakuten_denki_kyushu",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 11.31,
+      "regulatedRate": 11.31,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 3.92,
+      "regulatedRate": 3.92,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 4.29,
+      "regulatedRate": 4.29,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 4.77,
+      "regulatedRate": 4.77,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 4.79,
+      "regulatedRate": 4.79,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 4.31,
+      "regulatedRate": 4.31,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 3.92,
+      "regulatedRate": 3.92,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 3.68,
+      "regulatedRate": 3.68,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 3.8,
+      "regulatedRate": 3.8,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 4.0,
+      "regulatedRate": 4.0,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 4.29,
+      "regulatedRate": 4.29,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 4.51,
+      "regulatedRate": 4.51,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 4.33,
+      "regulatedRate": 4.33,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 3.86,
+      "regulatedRate": 3.86,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 3.33,
+      "regulatedRate": 3.33,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 3.09,
+      "regulatedRate": 3.09,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 3.11,
+      "regulatedRate": 3.11,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 3.21,
+      "regulatedRate": 3.21,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 3.19,
+      "regulatedRate": 3.19,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 3.09,
+      "regulatedRate": 3.09,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 2.74,
+      "regulatedRate": 2.74,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 2.23,
+      "regulatedRate": 2.23,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 1.75,
+      "regulatedRate": 1.75,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 1.4,
+      "regulatedRate": 1.4,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 1.42,
+      "regulatedRate": 1.42,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 1.58,
+      "regulatedRate": 1.58,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 1.79,
+      "regulatedRate": 1.79,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 1.85,
+      "regulatedRate": 1.85,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 1.91,
+      "regulatedRate": 1.91,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 1.81,
+      "regulatedRate": 1.81,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 1.75,
+      "regulatedRate": 1.75,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 1.75,
+      "regulatedRate": 1.75,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 2.38,
+      "regulatedRate": 2.38,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 3.88,
+      "regulatedRate": 3.88,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 6.56,
+      "regulatedRate": 6.56,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 7.07,
+      "regulatedRate": 7.07,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 6.72,
+      "regulatedRate": 6.72,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 6.19,
+      "regulatedRate": 6.19,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokkaido",
+      "year": 2027,
+      "month": 1,
+      "freeRate": 6.03,
+      "regulatedRate": 6.03,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 4.8,
+      "regulatedRate": 4.8,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 4.91,
+      "regulatedRate": 4.91,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 5.11,
+      "regulatedRate": 5.11,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 5.33,
+      "regulatedRate": 5.33,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 5.24,
+      "regulatedRate": 5.24,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 5.19,
+      "regulatedRate": 5.19,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 4.97,
+      "regulatedRate": 4.97,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 4.75,
+      "regulatedRate": 4.75,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 4.62,
+      "regulatedRate": 4.62,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 4.64,
+      "regulatedRate": 4.64,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 4.86,
+      "regulatedRate": 4.86,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 4.84,
+      "regulatedRate": 4.84,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 4.55,
+      "regulatedRate": 4.55,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 4.24,
+      "regulatedRate": 4.24,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 4.2,
+      "regulatedRate": 4.2,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 4.35,
+      "regulatedRate": 4.35,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 4.6,
+      "regulatedRate": 4.6,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 4.49,
+      "regulatedRate": 4.49,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 4.27,
+      "regulatedRate": 4.27,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 3.71,
+      "regulatedRate": 3.71,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 3.23,
+      "regulatedRate": 3.23,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 2.87,
+      "regulatedRate": 2.87,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 2.65,
+      "regulatedRate": 2.65,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 2.65,
+      "regulatedRate": 2.65,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 2.67,
+      "regulatedRate": 2.67,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 2.72,
+      "regulatedRate": 2.72,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 2.72,
+      "regulatedRate": 2.72,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 2.85,
+      "regulatedRate": 2.85,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 2.98,
+      "regulatedRate": 2.98,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 3.03,
+      "regulatedRate": 3.03,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 3.09,
+      "regulatedRate": 3.09,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 3.34,
+      "regulatedRate": 3.34,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 4.13,
+      "regulatedRate": 4.13,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 5.15,
+      "regulatedRate": 5.15,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 5.86,
+      "regulatedRate": 5.86,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 6.19,
+      "regulatedRate": 6.19,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 6.63,
+      "regulatedRate": 6.63,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_tohoku",
+      "year": 2027,
+      "month": 1,
+      "freeRate": 6.85,
+      "regulatedRate": 6.85,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 3.87,
+      "regulatedRate": 3.87,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 4.15,
+      "regulatedRate": 4.15,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 4.55,
+      "regulatedRate": 4.55,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 5.08,
+      "regulatedRate": 5.08,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 5.2,
+      "regulatedRate": 5.2,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 5.2,
+      "regulatedRate": 5.2,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 4.92,
+      "regulatedRate": 4.92,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 4.55,
+      "regulatedRate": 4.55,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 4.38,
+      "regulatedRate": 4.38,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 4.43,
+      "regulatedRate": 4.43,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 4.8,
+      "regulatedRate": 4.8,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 4.8,
+      "regulatedRate": 4.8,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 4.48,
+      "regulatedRate": 4.48,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 4.06,
+      "regulatedRate": 4.06,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 3.97,
+      "regulatedRate": 3.97,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 4.13,
+      "regulatedRate": 4.13,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 4.5,
+      "regulatedRate": 4.5,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 4.45,
+      "regulatedRate": 4.45,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 4.34,
+      "regulatedRate": 4.34,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 3.76,
+      "regulatedRate": 3.76,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 3.25,
+      "regulatedRate": 3.25,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 2.85,
+      "regulatedRate": 2.85,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 2.55,
+      "regulatedRate": 2.55,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 2.48,
+      "regulatedRate": 2.48,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 2.46,
+      "regulatedRate": 2.46,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 2.44,
+      "regulatedRate": 2.44,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 2.46,
+      "regulatedRate": 2.46,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 2.6,
+      "regulatedRate": 2.6,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 2.76,
+      "regulatedRate": 2.76,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 2.76,
+      "regulatedRate": 2.76,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 2.83,
+      "regulatedRate": 2.83,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 3.18,
+      "regulatedRate": 3.18,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 4.32,
+      "regulatedRate": 4.32,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 5.78,
+      "regulatedRate": 5.78,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 6.75,
+      "regulatedRate": 6.75,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 7.22,
+      "regulatedRate": 7.22,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 8.0,
+      "regulatedRate": 8.0,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_tokyo",
+      "year": 2027,
+      "month": 1,
+      "freeRate": 8.44,
+      "regulatedRate": 8.44,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 2.4,
+      "regulatedRate": 2.4,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 2.49,
+      "regulatedRate": 2.49,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 2.68,
+      "regulatedRate": 2.68,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 3.19,
+      "regulatedRate": 3.19,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 3.4,
+      "regulatedRate": 3.4,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 3.54,
+      "regulatedRate": 3.54,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 3.31,
+      "regulatedRate": 3.31,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 2.84,
+      "regulatedRate": 2.84,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 2.54,
+      "regulatedRate": 2.54,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 2.45,
+      "regulatedRate": 2.45,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 2.75,
+      "regulatedRate": 2.75,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 2.8,
+      "regulatedRate": 2.8,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 2.59,
+      "regulatedRate": 2.59,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 2.33,
+      "regulatedRate": 2.33,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 2.35,
+      "regulatedRate": 2.35,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 2.56,
+      "regulatedRate": 2.56,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 2.94,
+      "regulatedRate": 2.94,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 2.84,
+      "regulatedRate": 2.84,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 2.63,
+      "regulatedRate": 2.63,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 1.98,
+      "regulatedRate": 1.98,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 1.51,
+      "regulatedRate": 1.51,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 1.19,
+      "regulatedRate": 1.19,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 0.98,
+      "regulatedRate": 0.98,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 0.93,
+      "regulatedRate": 0.93,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 0.86,
+      "regulatedRate": 0.86,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 0.79,
+      "regulatedRate": 0.79,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 0.77,
+      "regulatedRate": 0.77,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 0.96,
+      "regulatedRate": 0.96,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 1.19,
+      "regulatedRate": 1.19,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 1.26,
+      "regulatedRate": 1.26,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 1.35,
+      "regulatedRate": 1.35,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 1.49,
+      "regulatedRate": 1.49,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 2.14,
+      "regulatedRate": 2.14,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 2.63,
+      "regulatedRate": 2.63,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 3.59,
+      "regulatedRate": 3.59,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 4.31,
+      "regulatedRate": 4.31,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 5.38,
+      "regulatedRate": 5.38,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_chubu",
+      "year": 2027,
+      "month": 1,
+      "freeRate": 5.89,
+      "regulatedRate": 5.89,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 4.36,
+      "regulatedRate": 4.36,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 4.46,
+      "regulatedRate": 4.46,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 4.62,
+      "regulatedRate": 4.62,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 4.57,
+      "regulatedRate": 4.57,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 4.22,
+      "regulatedRate": 4.22,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 4.01,
+      "regulatedRate": 4.01,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 3.86,
+      "regulatedRate": 3.86,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 3.93,
+      "regulatedRate": 3.93,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 3.96,
+      "regulatedRate": 3.96,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 4.09,
+      "regulatedRate": 4.09,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 4.17,
+      "regulatedRate": 4.17,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 4.07,
+      "regulatedRate": 4.07,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 3.78,
+      "regulatedRate": 3.78,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 3.49,
+      "regulatedRate": 3.49,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 3.41,
+      "regulatedRate": 3.41,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 3.48,
+      "regulatedRate": 3.48,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 3.54,
+      "regulatedRate": 3.54,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 3.48,
+      "regulatedRate": 3.48,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 3.3,
+      "regulatedRate": 3.3,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 2.93,
+      "regulatedRate": 2.93,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 2.54,
+      "regulatedRate": 2.54,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 2.25,
+      "regulatedRate": 2.25,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 2.04,
+      "regulatedRate": 2.04,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 2.09,
+      "regulatedRate": 2.09,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 2.17,
+      "regulatedRate": 2.17,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 2.33,
+      "regulatedRate": 2.33,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 2.35,
+      "regulatedRate": 2.35,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 2.42,
+      "regulatedRate": 2.42,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 2.42,
+      "regulatedRate": 2.42,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 2.43,
+      "regulatedRate": 2.43,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 2.45,
+      "regulatedRate": 2.45,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 2.75,
+      "regulatedRate": 2.75,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 3.51,
+      "regulatedRate": 3.51,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 4.75,
+      "regulatedRate": 4.75,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 5.1,
+      "regulatedRate": 5.1,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 5.01,
+      "regulatedRate": 5.01,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 4.77,
+      "regulatedRate": 4.77,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_hokuriku",
+      "year": 2027,
+      "month": 1,
+      "freeRate": 4.67,
+      "regulatedRate": 4.67,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 4.08,
+      "regulatedRate": 4.08,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 4.09,
+      "regulatedRate": 4.09,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 4.17,
+      "regulatedRate": 4.17,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 4.39,
+      "regulatedRate": 4.39,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 4.42,
+      "regulatedRate": 4.42,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 4.46,
+      "regulatedRate": 4.46,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 4.32,
+      "regulatedRate": 4.32,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 4.08,
+      "regulatedRate": 4.08,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 3.89,
+      "regulatedRate": 3.89,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 3.86,
+      "regulatedRate": 3.86,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 4.01,
+      "regulatedRate": 4.01,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 4.03,
+      "regulatedRate": 4.03,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 3.86,
+      "regulatedRate": 3.86,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 3.7,
+      "regulatedRate": 3.7,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 3.71,
+      "regulatedRate": 3.71,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 3.86,
+      "regulatedRate": 3.86,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 4.06,
+      "regulatedRate": 4.06,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 3.96,
+      "regulatedRate": 3.96,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 3.78,
+      "regulatedRate": 3.78,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 3.33,
+      "regulatedRate": 3.33,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 3.0,
+      "regulatedRate": 3.0,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 2.77,
+      "regulatedRate": 2.77,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 2.64,
+      "regulatedRate": 2.64,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 2.62,
+      "regulatedRate": 2.62,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 2.61,
+      "regulatedRate": 2.61,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 2.61,
+      "regulatedRate": 2.61,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 2.59,
+      "regulatedRate": 2.59,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 2.71,
+      "regulatedRate": 2.71,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 2.85,
+      "regulatedRate": 2.85,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 2.9,
+      "regulatedRate": 2.9,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 2.97,
+      "regulatedRate": 2.97,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 3.07,
+      "regulatedRate": 3.07,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 3.47,
+      "regulatedRate": 3.47,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 3.8,
+      "regulatedRate": 3.8,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 4.36,
+      "regulatedRate": 4.36,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 4.75,
+      "regulatedRate": 4.75,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 5.3,
+      "regulatedRate": 5.3,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_kansai",
+      "year": 2027,
+      "month": 1,
+      "freeRate": 5.54,
+      "regulatedRate": 5.54,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 5.95,
+      "regulatedRate": 5.95,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 6.05,
+      "regulatedRate": 6.05,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 6.27,
+      "regulatedRate": 6.27,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 6.35,
+      "regulatedRate": 6.35,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 6.03,
+      "regulatedRate": 6.03,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 5.86,
+      "regulatedRate": 5.86,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 5.64,
+      "regulatedRate": 5.64,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 5.56,
+      "regulatedRate": 5.56,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 5.49,
+      "regulatedRate": 5.49,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 5.59,
+      "regulatedRate": 5.59,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 5.76,
+      "regulatedRate": 5.76,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 5.66,
+      "regulatedRate": 5.66,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 5.32,
+      "regulatedRate": 5.32,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 4.92,
+      "regulatedRate": 4.92,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 4.88,
+      "regulatedRate": 4.88,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 5.0,
+      "regulatedRate": 5.0,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 5.19,
+      "regulatedRate": 5.19,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 5.07,
+      "regulatedRate": 5.07,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 4.8,
+      "regulatedRate": 4.8,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 4.19,
+      "regulatedRate": 4.19,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 3.65,
+      "regulatedRate": 3.65,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 3.23,
+      "regulatedRate": 3.23,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 2.96,
+      "regulatedRate": 2.96,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 2.99,
+      "regulatedRate": 2.99,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 3.06,
+      "regulatedRate": 3.06,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 3.21,
+      "regulatedRate": 3.21,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 3.23,
+      "regulatedRate": 3.23,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 3.36,
+      "regulatedRate": 3.36,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 3.43,
+      "regulatedRate": 3.43,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 3.48,
+      "regulatedRate": 3.48,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 3.53,
+      "regulatedRate": 3.53,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 3.87,
+      "regulatedRate": 3.87,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 4.83,
+      "regulatedRate": 4.83,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 6.22,
+      "regulatedRate": 6.22,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 6.88,
+      "regulatedRate": 6.88,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 7.01,
+      "regulatedRate": 7.01,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 7.08,
+      "regulatedRate": 7.08,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_chugoku",
+      "year": 2027,
+      "month": 1,
+      "freeRate": 7.13,
+      "regulatedRate": 7.13,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 4.68,
+      "regulatedRate": 4.68,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 4.8,
+      "regulatedRate": 4.8,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 5.0,
+      "regulatedRate": 5.0,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 5.0,
+      "regulatedRate": 5.0,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 4.65,
+      "regulatedRate": 4.65,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 4.41,
+      "regulatedRate": 4.41,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 4.23,
+      "regulatedRate": 4.23,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 4.25,
+      "regulatedRate": 4.25,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 4.27,
+      "regulatedRate": 4.27,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 4.41,
+      "regulatedRate": 4.41,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 4.53,
+      "regulatedRate": 4.53,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 4.41,
+      "regulatedRate": 4.41,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 4.1,
+      "regulatedRate": 4.1,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 3.74,
+      "regulatedRate": 3.74,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 3.67,
+      "regulatedRate": 3.67,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 3.76,
+      "regulatedRate": 3.76,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 3.86,
+      "regulatedRate": 3.86,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 3.76,
+      "regulatedRate": 3.76,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 3.57,
+      "regulatedRate": 3.57,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 3.12,
+      "regulatedRate": 3.12,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 2.65,
+      "regulatedRate": 2.65,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 2.29,
+      "regulatedRate": 2.29,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 2.06,
+      "regulatedRate": 2.06,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 2.1,
+      "regulatedRate": 2.1,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 2.2,
+      "regulatedRate": 2.2,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 2.33,
+      "regulatedRate": 2.33,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 2.37,
+      "regulatedRate": 2.37,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 2.45,
+      "regulatedRate": 2.45,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 2.47,
+      "regulatedRate": 2.47,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 2.49,
+      "regulatedRate": 2.49,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 2.53,
+      "regulatedRate": 2.53,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 2.88,
+      "regulatedRate": 2.88,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 3.74,
+      "regulatedRate": 3.74,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 5.15,
+      "regulatedRate": 5.15,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 5.63,
+      "regulatedRate": 5.63,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 5.59,
+      "regulatedRate": 5.59,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 5.43,
+      "regulatedRate": 5.43,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_shikoku",
+      "year": 2027,
+      "month": 1,
+      "freeRate": 5.37,
+      "regulatedRate": 5.37,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2023,
+      "month": 12,
+      "freeRate": 2.68,
+      "regulatedRate": 2.68,
+      "publishedAt": "2023-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 1,
+      "freeRate": 2.66,
+      "regulatedRate": 2.66,
+      "publishedAt": "2024-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 2,
+      "freeRate": 2.7,
+      "regulatedRate": 2.7,
+      "publishedAt": "2024-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 3,
+      "freeRate": 2.75,
+      "regulatedRate": 2.75,
+      "publishedAt": "2024-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 4,
+      "freeRate": 2.62,
+      "regulatedRate": 2.62,
+      "publishedAt": "2024-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 5,
+      "freeRate": 2.58,
+      "regulatedRate": 2.58,
+      "publishedAt": "2024-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 6,
+      "freeRate": 2.49,
+      "regulatedRate": 2.49,
+      "publishedAt": "2024-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 7,
+      "freeRate": 2.39,
+      "regulatedRate": 2.39,
+      "publishedAt": "2024-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 8,
+      "freeRate": 2.28,
+      "regulatedRate": 2.28,
+      "publishedAt": "2024-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 9,
+      "freeRate": 2.29,
+      "regulatedRate": 2.29,
+      "publishedAt": "2024-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 10,
+      "freeRate": 2.36,
+      "regulatedRate": 2.36,
+      "publishedAt": "2024-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 11,
+      "freeRate": 2.33,
+      "regulatedRate": 2.33,
+      "publishedAt": "2024-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2024,
+      "month": 12,
+      "freeRate": 2.18,
+      "regulatedRate": 2.18,
+      "publishedAt": "2024-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 1,
+      "freeRate": 2.04,
+      "regulatedRate": 2.04,
+      "publishedAt": "2025-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 2,
+      "freeRate": 2.06,
+      "regulatedRate": 2.06,
+      "publishedAt": "2025-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 3,
+      "freeRate": 2.15,
+      "regulatedRate": 2.15,
+      "publishedAt": "2025-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 4,
+      "freeRate": 2.27,
+      "regulatedRate": 2.27,
+      "publishedAt": "2025-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 5,
+      "freeRate": 2.18,
+      "regulatedRate": 2.18,
+      "publishedAt": "2025-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 6,
+      "freeRate": 1.99,
+      "regulatedRate": 1.99,
+      "publishedAt": "2025-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 7,
+      "freeRate": 1.62,
+      "regulatedRate": 1.62,
+      "publishedAt": "2025-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 8,
+      "freeRate": 1.34,
+      "regulatedRate": 1.34,
+      "publishedAt": "2025-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 9,
+      "freeRate": 1.14,
+      "regulatedRate": 1.14,
+      "publishedAt": "2025-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 10,
+      "freeRate": 1.02,
+      "regulatedRate": 1.02,
+      "publishedAt": "2025-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 11,
+      "freeRate": 1.05,
+      "regulatedRate": 1.05,
+      "publishedAt": "2025-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2025,
+      "month": 12,
+      "freeRate": 1.06,
+      "regulatedRate": 1.06,
+      "publishedAt": "2025-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 1,
+      "freeRate": 1.11,
+      "regulatedRate": 1.11,
+      "publishedAt": "2026-01-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 2,
+      "freeRate": 1.11,
+      "regulatedRate": 1.11,
+      "publishedAt": "2026-02-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 3,
+      "freeRate": 1.19,
+      "regulatedRate": 1.19,
+      "publishedAt": "2026-03-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 4,
+      "freeRate": 1.29,
+      "regulatedRate": 1.29,
+      "publishedAt": "2026-04-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 5,
+      "freeRate": 1.32,
+      "regulatedRate": 1.32,
+      "publishedAt": "2026-05-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 6,
+      "freeRate": 1.37,
+      "regulatedRate": 1.37,
+      "publishedAt": "2026-06-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 7,
+      "freeRate": 1.47,
+      "regulatedRate": 1.47,
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 8,
+      "freeRate": 1.8,
+      "regulatedRate": 1.8,
+      "publishedAt": "2026-08-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 9,
+      "freeRate": 2.14,
+      "regulatedRate": 2.14,
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 10,
+      "freeRate": 2.52,
+      "regulatedRate": 2.52,
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 11,
+      "freeRate": 2.71,
+      "regulatedRate": 2.71,
+      "publishedAt": "2026-11-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2026,
+      "month": 12,
+      "freeRate": 2.92,
+      "regulatedRate": 2.92,
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "companyKey": "octopus_energy_kyushu",
+      "year": 2027,
+      "month": 1,
+      "freeRate": 3.0,
+      "regulatedRate": 3.0,
       "publishedAt": "2027-01-01"
     }
   ]
