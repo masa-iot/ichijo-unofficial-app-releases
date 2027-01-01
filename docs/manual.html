@@ -826,6 +826,9 @@
     <li class="sub"><a href="#annotated-drawings-overview">画面の基本構成</a></li>
     <li class="sub"><a href="#annotated-drawings-create">自由帳を作る</a></li>
     <li class="sub"><a href="#annotated-drawings-editor">書き込む画面</a></li>
+    <li class="sub"><a href="#annotated-drawings-duplicate">自由帳を複製する</a></li>
+    <li class="sub"><a href="#annotated-drawings-measurements">寸法の一覧</a></li>
+    <li class="sub"><a href="#annotated-drawings-export">書き出す</a></li>
     <li class="sub"><a href="#annotated-drawings-move">新しい版へ移す</a></li>
     <li class="sub"><a href="#annotated-drawings-source">元の図面を差し替える・削除するとき</a></li>
     <li class="sub"><a href="#annotated-drawings-limit">無料版で作れる冊数</a></li>
@@ -951,6 +954,7 @@
     <li><a href="#settings">設定</a></li>
     <li class="sub"><a href="#settings-premium">プレミアム</a></li>
     <li class="sub"><a href="#settings-backup">バックアップ</a></li>
+    <li class="sub"><a href="#settings-device-transfer">別の端末にコピー</a></li>
     <li class="sub"><a href="#settings-rebuild">データ管理</a></li>
     <li class="sub"><a href="#settings-class">でんき通信簿のクラス</a></li>
     <li class="sub"><a href="#settings-family">家族と共有</a></li>
@@ -2869,7 +2873,7 @@
   </figure>
 </div>
 <ol class="steps">
-  <li><strong>図面を開いて［連絡帳に追加］を押す</strong><p>PDFビューアでは右下の［連絡帳に追加］、図面チェックでは上のバーの連絡帳のアイコン（連絡帳に追加）です。いま見ているページで「範囲を囲む」の画面が開きます。図面チェックの 2 版比較では、新しい版の図面に付きます（新しい版にそのページが無いときは古い版）。</p></li>
+  <li><strong>図面を開いて［連絡帳に追加］を押す</strong><p>PDFビューアでは右下の［連絡帳に追加］、図面チェックでは上のバーの連絡帳のアイコン（連絡帳に追加）です。いま見ているページが、直前に見ていた位置と拡大率のまま、「範囲を囲む」の画面で開きます。図面チェックの 2 版比較では、新しい版の図面に付きます（新しい版にそのページが無いときは古い版）。</p></li>
   <li><strong>確認したい所を指でぐるっと囲む</strong><p>囲んだ所の周りが四角く切り抜かれます。四隅を動かすと範囲を広げられます。囲まずに追加するときは［囲まずに、画像なしで追加］を押します（画像の無い、ページに付いた確認事項になります）。</p></li>
   <li><strong>［この範囲で書き込む］を押す</strong><p>「書き込み」の画面で、丸・矢印・文字・寸法・スタンプなどを書き込めます。道具の使い方は <a href="#markup">書き込みの道具</a> を見てください（図面自由帳と同じ道具です）。上のバーの ？ で「書き込みの使い方」が開きます。</p></li>
   <li><strong>［次へ］を押す</strong><p>「確認事項を追加」の画面が開きます。書き込みは切り抜いた画像に含まれます。あとから［書き込みを編集］で直せます。</p></li>
@@ -3066,6 +3070,7 @@
   <li><strong>上のバーの件数</strong>：いま見ているページに確認事項・メモがあるとき、件数の付いたボタンが出ます。押すと「P3 の確認事項・メモ」が開き、［新しく追加］でこのページに追加できます（見積り・仕様書の PDF でも出ます）</li>
 </ul>
 <p>印・切り替え・ページの帯は、図面の PDF に確認事項・メモが付いているときだけ出ます。</p>
+<p>PDFビューアと図面チェックでは、番号の印を長押しして、狙った位置へ動かせます（囲んだ範囲は変わりません）。動かした直後に出る［取り消す］で元に戻せます。</p>
 
 <h4>図面チェック</h4>
 <ul>
@@ -3076,7 +3081,7 @@
 </ul>
 
 <h4>「位置を確認してください」の印</h4>
-<p>位置がずれているかもしれない印は、外側に点線の輪が付きます（ウチメモ+ から移したもの・書類を差し替えたもの）。詳細で［この位置でよい］を押すと、ふつうの印に戻ります（<a href="#meeting-notes-place-notice">位置・項目を確認する</a>）。</p>
+<p>位置がずれているかもしれない印は、外側に点線の丸が付きます（ウチメモ+ から移したもの・書類を差し替えたもの）。詳細で［この位置でよい］を押すと、ふつうの印に戻ります（<a href="#meeting-notes-place-notice">位置・項目を確認する</a>）。</p>
 
 <!-- ───────────────────────────── -->
 <h3 id="meeting-notes-meeting">打ち合わせ</h3>
@@ -3431,7 +3436,7 @@
 <p>図面自由帳は、次の 2 か所から開きます。</p>
 <ul>
   <li><strong>便利ツール</strong>：「アプリ内ツール」のいちばん上の「図面自由帳」（図面に寸法や家具、メモを書き込む）。<a href="#home-custom">カスタムのホーム</a>では、ホームのボタンとして置くこともできます（ホームに置いたときは、便利ツールの一覧には出ません）</li>
-  <li><strong>図面を開いた画面</strong>：ドキュメント管理で図面のファイルを開くと、右下の「連絡帳に追加」の上にボタンが出ます。その図面の自由帳がまだ無いときは「自由帳を作る」、あるときは「自由帳を開く（◯冊）」です。「自由帳を開く」を押すと「この図面の自由帳」が開き、冊を選んだり、新しく作ったりできます</li>
+  <li><strong>図面を開いた画面</strong>：ドキュメント管理で図面のファイルを開くと、右下の「連絡帳に追加」の上にボタンが出ます。その図面の自由帳がまだ無いときは「自由帳を作る」、あるときは「自由帳を開く（◯冊）」です。「自由帳を開く」を押すと「この図面の自由帳」が開き、冊を選んだり、新しく作ったり、複製したりできます</li>
 </ul>
 <div class="shot-grid">
   <figure class="shot-phone">
@@ -3443,7 +3448,7 @@
 
 <h4>一覧</h4>
 <ul>
-  <li><strong>カード</strong>：1 ページ目の小さな絵・自由帳の名前・元の図面・「◯ 更新」。直した日の新しい順に並びます</li>
+  <li><strong>カード</strong>：1 ページ目の小さな絵・自由帳の名前・元の図面・「◯ 更新」と［複製］（<a href="#annotated-drawings-duplicate">自由帳を複製する</a>）。直した日の新しい順に並びます</li>
   <li><strong>「新しい版があります」</strong>：元の図面より新しい版を取り込むと表示されます。<a href="#annotated-drawings-move">新しい版へ移す</a>から、書き込みを新しい版の図面へ移せます</li>
   <li><strong>「移す前の図面 ◯件」</strong>：新しい版へ移したことがある冊に表示されます。移す前の図面と書き込みを、見るだけで開けます</li>
   <li>カードを長押しすると、自由帳を削除できます（確認：「「◯◯」を削除してよいですか？ 書き込みもすべて削除されます。」）</li>
@@ -3469,9 +3474,9 @@
   </figure>
 </div>
 <ul>
-  <li><strong>上のバー</strong>：題（自由帳の名前）・［保存］・？（「図面自由帳の使い方」）</li>
+  <li><strong>上のバー</strong>：題（自由帳の名前）・？（「図面自由帳の使い方」）・︙（<a href="#annotated-drawings-measurements">寸法の一覧</a>・<a href="#annotated-drawings-export">書き出す</a>）・［保存］</li>
   <li><strong>図面</strong>：1 本の指で書く、2 本の指で図面を動かす・広げる。全部のページに書き込めます</li>
-  <li><strong>下の道具</strong>：選ぶ・書く・スタンプ・寸法の組と、［ペン］（色・太さ・種類・大きさ）。使い方は <a href="#markup">書き込みの道具</a> を見てください（打ち合わせ連絡帳の書き込みと同じです）</li>
+  <li><strong>下の道具</strong>：選ぶ・書く・スタンプ・寸法・白黒の組と、［ペン］（色・太さ・種類・大きさ）。使い方は <a href="#markup">書き込みの道具</a> を見てください（打ち合わせ連絡帳の書き込みと同じです）</li>
   <li><strong>目のボタン</strong>：押している間、書き込みを隠して元の図面だけを見られます</li>
 </ul>
 
@@ -3489,6 +3494,49 @@
   <li>保存しないまま閉じようとすると「変更を保存しますか？」と出ます。［保存］で保存して閉じ、［破棄する］で書き込みを捨てて閉じます。［キャンセル］で書き込む画面に戻ります</li>
   <li>保存していない書き込みが残っている自由帳を開くと、「保存していない書き込みがあります」と出ます。［続きから書く］でその書き込みから続けるか、［破棄する］で保存した形から開きます</li>
 </ul>
+
+<h3 id="annotated-drawings-duplicate">自由帳を複製する</h3>
+<figure class="shot-band">
+  <img src="images/annotated_drawing_list_duplicate.webp" width="720" height="338" alt="図面自由帳の一覧のカード（直した日の右に［複製］）" loading="lazy" decoding="async">
+  <figcaption>カードの［複製］</figcaption>
+</figure>
+<p>自由帳を、書き込みも含めて複製できます。一覧と「この図面の自由帳」のカードの［複製］を押し、「自由帳の名前」を入れて［複製］を押します（初めは「◯◯ のコピー」）。複製した自由帳は一覧のいちばん上に出て、「複製しました」と出ます。</p>
+<ul>
+  <li>保存していない書き込みがあるときは、先に保存するかを聞かれます（［保存して複製］）</li>
+  <li>新しい版へ移す前に複製しておくと、片方だけを移して、前の版の書き込みも直せるまま残せます（<a href="#annotated-drawings-move">新しい版へ移す</a>）</li>
+  <li>複製も 1 冊と数えます。無料版では、1 冊あるときに［複製］を押すと案内が出ます（<a href="#annotated-drawings-limit">無料版で作れる冊数</a>）</li>
+</ul>
+
+<h3 id="annotated-drawings-measurements">寸法の一覧</h3>
+<div class="shot-grid">
+  <figure class="shot-phone">
+    <img src="images/annotated_drawing_measurements.webp" width="720" height="1565" alt="「寸法の一覧」の画面（ページごとに、種類のアイコン・名前・値）" loading="lazy" decoding="async">
+    <figcaption>寸法の一覧</figcaption>
+  </figure>
+</div>
+<p>書き込む画面の右上の ︙ から「寸法の一覧」を開くと、書き込んだ寸法（自由記述・幅・高さ・箱）をページごとに一覧で確認できます。一覧の寸法を押すと、図面のその寸法の場所へ移動します。保存していない書き込みも一覧に入ります。寸法が 1 つも無いときは「まだ寸法がありません」と出ます。</p>
+
+<h3 id="annotated-drawings-export">書き出す</h3>
+<div class="shot-grid">
+  <figure class="shot-phone">
+    <img src="images/annotated_drawing_export_sheet.webp" width="720" height="1565" alt="「書き出す」のシート（図面の画像・寸法の一覧（PDF）・寸法の一覧をコピー）" loading="lazy" decoding="async">
+    <figcaption>書き出す</figcaption>
+  </figure>
+  <figure class="shot-phone">
+    <img src="images/annotated_drawing_export_range.webp" width="720" height="1565" alt="「範囲を選ぶ」の画面（図面の一部を四角で囲んだ所・［この範囲で書き出す］）" loading="lazy" decoding="async">
+    <figcaption>範囲を選ぶ</figcaption>
+  </figure>
+</div>
+<p>自由帳の図面と寸法を、ファイルにして保存・共有できます。書き込む画面の右上の ︙ から「書き出す」を開きます。「寸法の一覧」と、移す前の図面を見る画面では、右上のダウンロードアイコン（書き出す）から開けます。無料版の 1 冊でも書き出せます。</p>
+<table>
+  <thead><tr><th>書き出すもの</th><th>中身</th></tr></thead>
+  <tbody>
+    <tr><td>図面の画像</td><td>「範囲を選ぶ」の画面で、書き出す範囲を指でなぞって囲み、四隅の丸を動かして大きさを調整してから、［この範囲で書き出す］を押します。書き込みを含めた PNG の画像になります。初めはページ全体が選ばれています（「ページ全体」で戻せます）</td></tr>
+    <tr><td>寸法の一覧（PDF）</td><td>寸法の一覧を、A4 の表の PDF にします（単位 mm）</td></tr>
+    <tr><td>寸法の一覧をコピー</td><td>寸法の一覧を文字でコピーします。メモやメッセージに貼り付けられます</td></tr>
+  </tbody>
+</table>
+<p>寸法が 1 つも無いときは、寸法の一覧の 2 つは押せません（図面の画像は書き出せます）。</p>
 
 <h3 id="annotated-drawings-move">新しい版へ移す</h3>
 <div class="shot-grid">
@@ -3519,6 +3567,7 @@
 </ol>
 <ul>
   <li>移しても自由帳は 1 冊のままで、移す前の図面と書き込みは「移す前の図面」に見るだけで残ります</li>
+  <li>前の版の書き込みも直せるまま残したいときは、先に［複製］で自由帳を複製し、片方だけを移します（<a href="#annotated-drawings-duplicate">自由帳を複製する</a>・2 冊になるので、無料版ではできません）</li>
   <li>移したあとは「位置を確認してください」の印が付きます。書き込む画面の［保存］の左のボタンを押し、位置を確認して［この位置でよい］を押してください。移したあとに直せるのは、まとめて動かす位置のずれだけです。大きさと向きのずれは、移す前に［調整］で合わせてください</li>
   <li>新しい版にないページの書き込みは移さず、移す前の図面に残ります（「新しい版に ◯ はありません」）</li>
   <li>ページの組み合わせを決めていないときは、同じ番号のページに重ねます</li>
@@ -3537,9 +3586,9 @@
     <figcaption>無料版で作れる冊数</figcaption>
   </figure>
 </div>
-<p>無料版で作れる自由帳は 1 冊までです。2 冊目を作ろうとすると、作る前に案内が出ます。</p>
+<p>無料版で作れる自由帳は 1 冊までです（複製も 1 冊と数えます）。2 冊目を作ろうとしたときや、［複製］を押したときは、作る前に案内が出ます。</p>
 <ul>
-  <li>今ある自由帳は、これまでどおり使えます。新しい版の図面へ書き込みを移すこともできます</li>
+  <li>今ある自由帳は、これまでどおり使えます（書き出しもできます）。新しい版の図面へ書き込みを移すこともできます</li>
   <li>新しい版の図面があるときは、案内の［新しい版へ移す］から、今の自由帳の書き込みを新しい版へ移せます</li>
   <li><a href="#settings-premium">プレミアム</a>では、冊数の制限なく作れます（［プレミアムで作る］）</li>
 </ul>
@@ -3547,12 +3596,14 @@
 <h3 id="annotated-drawings-actions">操作リファレンス</h3>
 <div class="action-box">
   <div class="action-row"><strong>［新しく作る］</strong><span>図面を選んで、名前を付けて作る</span></div>
+  <div class="action-row"><strong>カードの［複製］</strong><span>名前を付けて自由帳を複製する</span></div>
   <div class="action-row"><strong>カードをタップ</strong><span>書き込む画面を開く</span></div>
   <div class="action-row"><strong>カードを長押し</strong><span>自由帳を削除（確認ダイアログ）</span></div>
   <div class="action-row"><strong>「新しい版があります」</strong><span>新しい版に重ねて確認してから、書き込みを移す</span></div>
   <div class="action-row"><strong>「移す前の図面 ◯件」</strong><span>移す前の図面と書き込みを見る（見るだけ）</span></div>
   <div class="action-row"><strong>上の題をタップ</strong><span>名前を変える</span></div>
   <div class="action-row"><strong>［保存］</strong><span>書き込みを保存する</span></div>
+  <div class="action-row"><strong>右上の ︙</strong><span>寸法の一覧・書き出す（図面の画像・寸法の一覧の PDF・コピー）</span></div>
   <div class="action-row"><strong>目のボタンを押している間</strong><span>書き込みを隠す</span></div>
   <div class="action-row"><strong>2 本の指</strong><span>図面を動かす・広げる</span></div>
   <div class="action-row"><strong>外付けのキーボード</strong><span>戻す・コピー・複製などのキー（<a href="#annotated-drawings-keyboard">下の表</a>）</span></div>
@@ -3584,7 +3635,7 @@
 
 <div class="shot-grid">
   <figure class="shot-phone">
-    <img src="images/annotated_drawing_editor.webp" width="720" height="1565" alt="書き込む画面の下に並んだ道具（選ぶ・書く・スタンプ・寸法・［ペン］）" loading="lazy" decoding="async">
+    <img src="images/annotated_drawing_editor.webp" width="720" height="1565" alt="書き込む画面の下に並んだ道具（選ぶ・書く・スタンプ・寸法・白黒・［ペン］）" loading="lazy" decoding="async">
     <figcaption>下の道具の並び</figcaption>
   </figure>
   <figure class="shot-phone">
@@ -3608,12 +3659,14 @@
     <tr><td>選ぶ</td><td>—</td><td>図形を押して選ぶ。何もない所から指でなぞって囲むと、まとめて選べます。選んだ図形は指で動かせます</td></tr>
     <tr><td>書く</td><td>文字・丸・四角・矢印・手書き</td><td>丸・四角・矢印は指でなぞった大きさで描きます。文字は押した所に書き込みます（複数行も書けます）</td></tr>
     <tr><td>スタンプ</td><td>追加・移動・修正・削除・コンセント・スイッチ</td><td>押した所に置きます。追加・移動・修正・削除は札（図面には ADD・MOVE・COR・DEL と表示されます）、コンセント・スイッチは記号です</td></tr>
-    <tr><td>寸法</td><td>手入力</td><td>線を引いてから、寸法の文字を入れます（例: 910を1000に）。図面の長さから寸法を計算はしません。測った値を書いてください</td></tr>
+    <tr><td>寸法</td><td>自由記述・幅・高さ・箱</td><td>自由記述は、線を引いてから好きな文字を入れます（例: 910を1000に）。幅は線を引いて、高さは点を押して、箱は四角を引いてから、名前（任意）と mm の数を入れます（箱は幅・奥行・高さ）。図面の長さから寸法を計算はしません。測った値を書いてください</td></tr>
+    <tr><td>白黒</td><td>—</td><td>四角を引いた範囲の図面を白黒にします。書き込みは色のまま残るので、目立たせたい書き込みの下を白黒にすると見やすくなります</td></tr>
   </tbody>
 </table>
 <h4>寸法と文字の書き方</h4>
 <ul>
-  <li><strong>寸法</strong>：［寸法］を選び、図面の上で指を動かして線を引きます。指を離すと「寸法」の小窓が開くので、寸法の文字を入れて［OK］を押します（40 字まで）。［キャンセル］を押すと、引いた線も消えます</li>
+  <li><strong>寸法</strong>：［寸法］の［自由記述］を選び、図面の上で指を動かして線を引きます。指を離すと「寸法」の小窓が開くので、寸法の文字を入れて［OK］を押します（40 字まで）。［キャンセル］を押すと、引いた線も消えます。［幅］［高さ］［箱］では、小窓で名前（任意）と mm の数を入れます</li>
+  <li>幅・高さ・箱の名前と数は、ほかの寸法・文字・スタンプに重なるとき、自動で少しずらして表示します</li>
   <li><strong>文字</strong>：［書く］の［文字］を選び、図面の何も無い所を押します。「文字を書き込む」の小窓に文字を入れて［OK］を押すと、押した所を左上にして置かれます。改行して複数行も書けます（500 字まで）</li>
   <li>置いた寸法と文字は選んだ状態になり、下の［編集］で中身を変えられます（<a href="#markup-select">選んだ図形の操作</a>）</li>
 </ul>
@@ -3625,7 +3678,7 @@
   <li><strong>種類</strong>：実線・点線</li>
   <li><strong>大きさ</strong>：小・中・大（文字とスタンプの大きさ）</li>
 </ul>
-<p>出る行は、今の道具で変わります。丸・四角・矢印・手書き・寸法は色・太さ・種類、文字とスタンプは色・大きさです。［選ぶ］で何も選んでいないときは、色・太さ・種類が出ます（次に描く線の設定）。図形を選んでいるときは、選んだ図形に合う行が出て、［ペン］で替えると選んだ図形も替わります。</p>
+<p>出る行は、今の道具で変わります。丸・四角・矢印・手書き・寸法（自由記述・幅・箱）は色・太さ・種類、寸法の高さは色・太さ、文字とスタンプは色・大きさです。白黒では［ペン］は押せません。［選ぶ］で何も選んでいないときは、色・太さ・種類が出ます（次に描く線の設定）。図形を選んでいるときは、選んだ図形に合う行が出て、［ペン］で替えると選んだ図形も替わります。</p>
 
 <h3 id="markup-select">選んだ図形の操作</h3>
 <div class="shot-grid">
@@ -4533,7 +4586,7 @@
 <h5>画像に入る内容（上から順）</h5>
 <ol>
   <li><strong>得した合計</strong>（前年の同じ月と比べられる場合は前年比つき）</li>
-  <li><strong>内訳</strong>：売電収入／自家消費で買わなくて済んだ（全部売っていたら）／蓄電池から使って買わなくて済んだ（充電→放電・充放電効率・ロス）。締めに収支・自給率</li>
+  <li><strong>内訳</strong>：売電収入／自家消費で買わなくて済んだ（全部売っていたら）／蓄電池から使って買わなくて済んだ（充電→放電・充放電効率・ロス）。締めに収支・支払った電気代・自給率</li>
   <li><strong>電力量</strong>：発電・消費・売電・買電（kWh）</li>
   <li><strong>日別の得した額</strong>：ミニヒートマップ（いちばん得した日に 👑）</li>
   <li><strong>この月のベスト</strong>：最も得した日／最大発電日／黒字日数／買電ゼロ日数</li>
@@ -5087,7 +5140,7 @@
 </div>
 
 <h3 id="maintenance-family-device-change">機種変更のとき</h3>
-<p>共有への参加は端末ごとに結びついているため、新しい端末には自動で引き継がれません。バックアップの復元でも共有は引き継がれず、復元した端末では共有がオフに戻るか、「同期の再設定が必要です」の案内が出ます。案内が出た場合は「再設定」から「共有をオフにする」を選んでください。そのあと、下の手順で参加し直してください。</p>
+<p>共有への参加は端末ごとに結びついているため、新しい端末には自動で引き継がれません。バックアップの復元や［別の端末にコピー］でも共有は引き継がれず、復元・受け取りをした端末では共有がオフに戻るか、「同期の再設定が必要です」の案内が出ます。案内が出た場合は「再設定」から「共有をオフにする」を選んでください。そのあと、下の手順で参加し直してください。</p>
 <ul>
   <li><strong>メンバーの場合</strong>：旧端末で<strong>共有から退出</strong>してから、新端末で<strong>招待から参加</strong>します。旧端末で退出し忘れたときは、管理者に旧端末のメンバーを外してもらってください</li>
   <li><strong>管理者の場合</strong>：旧端末で<strong>全員を外して退出</strong>して共有をいったん終了し、新端末で<strong>共有をはじめる</strong>から作り直して、家族を招待し直してください。各メンバーのデータはそれぞれの端末に残ります</li>
@@ -5539,6 +5592,7 @@
   <li><strong>湿度計算ツール</strong>（アプリ内）</li>
   <li><strong>熱負荷計算ツール</strong>（外部：UA値から熱負荷をシミュレーション）</li>
   <li><strong>エアコン仕様比較表</strong>（外部：一条で選べるエアコンのスペック一覧）</li>
+  <li><strong>それ、頼んでない！</strong>（いちばん下の「息抜き」：図面の間違い探しゲーム・ブラウザで開きます）</li>
 </ul>
 <p>たとえば暮らしモードでは、でんき通信簿とお手入れ当番表がホームのボタンにあるため、一覧には出ません。<a href="#home-custom">カスタムのホーム</a>で道具をボタンとして置いたときも同じです。全部がホームにあるときは「すべてホームに表示されています」と出ます。</p>
 
@@ -5607,7 +5661,7 @@
 <ol>
   <li><strong>個人設定</strong>：マイページ</li>
   <li><strong>プレミアム</strong>：内容と価格の案内ページへの入口</li>
-  <li><strong>データ管理</strong>：バックアップ、復元、データ再構築、デモモード、でんき通信簿のクラス（提出したことがあるとき）、家族と共有</li>
+  <li><strong>データ管理</strong>：バックアップ、復元、別の端末にコピー、データ再構築、デモモード、でんき通信簿のクラス（提出したことがあるとき）、家族と共有</li>
   <li><strong>表示</strong>：モード切替、ホームを編集、新居カウンターの日を省略、テーマ、言語</li>
   <li><strong>アプリ</strong>：レビュー、フィードバック、チュートリアル、お知らせ、マニュアル、バージョン、ライセンス</li>
 </ol>
@@ -5650,17 +5704,18 @@
   <thead><tr><th>項目</th><th>動作</th></tr></thead>
   <tbody>
     <tr><td>バックアップ作成</td><td>PDFとデータベースをまとめてZipファイルに保存。「保存」（保存先を選ぶ）か「共有」（他のアプリに送る）を選び、保存先（クラウド・他端末等）を選択できます。破損検知の仕組み付き。</td></tr>
-    <tr><td>バックアップ復元</td><td>Zipファイル選択 → 確認ダイアログ → 復元処理 → 再起動（詳細は下記）</td></tr>
+    <tr><td>バックアップ復元</td><td>Zipファイル選択 → 中身の検証 → 確認ダイアログ（件数と作成日）→ 復元処理 → 再起動（詳細は下記）</td></tr>
   </tbody>
 </table>
 
 <h4>復元の流れ</h4>
-<p>復元処理は<strong>整合性を事前に検証してから実行</strong>されます。検証に失敗した場合は、現在の端末内データには一切手を付けずに中断します。</p>
+<p>選んだ Zip ファイルは、復元する前に<strong>中身を検証</strong>します（「バックアップを確認しています...」）。検証に失敗した場合は、現在の端末内データには一切手を付けずに中断します。</p>
 <ul>
-  <li><strong>整合性OK</strong>：そのまま復元を実行し、完了後に再起動を案内</li>
+  <li><strong>検証OK</strong>：「復元しますか？」の確認が出ます。この端末とバックアップの中身の件数（図面番号・確認事項・図面自由帳）と、バックアップの作成日を見比べてから［復元］を押すと、復元を実行し、完了後に再起動を案内します</li>
   <li><strong>バックアップのバージョンが新しすぎる</strong>：アプリを最新版にアップデート後、再試行</li>
   <li><strong>ファイルが壊れている</strong>：転送中に破損した可能性あり。元データからコピーし直してください</li>
 </ul>
+<p>お手入れ当番表を<a href="#maintenance-family">家族と共有</a>している端末では、確認に「この端末の家族と共有は停止します。あとで再開できます。」と出て、復元の直前に共有を停止します。復元のあと、家族と共有の画面の［共有を再開］で戻せます。</p>
 
 <div class="callout info">
   <p><strong>復元完了後は再起動が必要です。</strong></p>
@@ -5680,14 +5735,56 @@
     <figcaption>① 作成：保存／共有シート</figcaption>
   </figure>
   <figure class="shot-phone">
-    <img src="images/settings_restore_confirm.webp" width="720" height="1565" alt="バックアップ復元前の警告ダイアログ" loading="lazy" decoding="async">
-    <figcaption>② 復元前の警告ダイアログ</figcaption>
+    <img src="images/settings_restore_confirm.webp" width="720" height="1565" alt="「復元しますか？」の確認（この端末で追加・変更した内容は消えます・この端末とバックアップの中身の件数・作成日）" loading="lazy" decoding="async">
+    <figcaption>② 復元前の確認（件数と作成日）</figcaption>
   </figure>
   <figure class="shot-phone">
     <img src="images/settings_restore_done.webp" width="720" height="1565" alt="バックアップ復元完了ダイアログ" loading="lazy" decoding="async">
     <figcaption>③ 復元完了ダイアログ</figcaption>
   </figure>
 </div>
+
+<h3 id="settings-device-transfer">別の端末にコピー</h3>
+<p>同じWi-Fiにつないだ 2 台の間で、図面などの PDF とアプリのデータをまるごとコピーできます。機種変更や、タブレットでも図面を見たいときに使えます。iPhone・iPad と Android の間でもコピーできます。デモモード中は使えません。</p>
+
+<div class="callout danger">
+  <p><strong>⚠️ 受け取る端末のデータは、送る端末と同じ内容に置き換わります。</strong> 受け取る端末で追加・変更した内容は消えます。受け取る前に、受け取る端末で［バックアップ作成］をしておくことを推奨します。送る端末のデータは変わりません。</p>
+</div>
+
+<div class="shot-grid">
+  <figure class="shot-phone">
+    <img src="images/settings_device_transfer.webp" width="720" height="1565" alt="「別の端末にコピー」の画面（2台とも、この画面を開いてください・送る端末はデータはそのまま・受け取る端末はデータは置き換わる・［この端末から送る］［この端末で受け取る］）" loading="lazy" decoding="async">
+    <figcaption>別の端末にコピー</figcaption>
+  </figure>
+  <figure class="shot-phone">
+    <img src="images/device_receive_qr.webp" width="720" height="1565" alt="受け取る端末に出た QR コード（このQRコードは◯時◯分まで使えます・QR コードは隠しています）" loading="lazy" decoding="async">
+    <figcaption>受け取る端末の QR コード</figcaption>
+  </figure>
+  <figure class="shot-phone">
+    <img src="images/device_send_confirm.webp" width="720" height="1600" alt="送る前の画面（送り先・送る内容の件数とデータの大きさ・［送る］）" loading="lazy" decoding="async">
+    <figcaption>送る前の画面</figcaption>
+  </figure>
+  <figure class="shot-phone">
+    <img src="images/device_receive_confirm.webp" width="720" height="1565" alt="「受け取りますか？」の確認（この端末 → 受け取る中身の件数・データの大きさ）" loading="lazy" decoding="async">
+    <figcaption>受け取る前の確認</figcaption>
+  </figure>
+</div>
+
+<ol class="steps">
+  <li><strong>2 台を同じWi-Fiにつなぐ</strong><p>ゲスト用など、端末どうしの通信を止めているWi-Fiでは使えません。家のルーターのWi-Fiにつないでください。</p></li>
+  <li><strong>2 台とも、設定 → データ管理 →［別の端末にコピー］を開く</strong><p>受け取る端末で［この端末で受け取る］を押すと、QRコードが出ます。QRコードは、画面に出ている時刻まで使えます。過ぎたときは［新しいQRコードを表示］を押してください。</p></li>
+  <li><strong>送る端末で［この端末から送る］を押し、受け取る端末のQRコードを読み取る</strong><p>カメラが開きます。iPhone・iPad では、初めて使うときにカメラとローカルネットワークの許可を求められるので、許可してください。</p></li>
+  <li><strong>送る端末で、送り先と送る内容を見て［送る］を押す</strong><p>送る内容には、図面番号・確認事項・図面自由帳の件数と、データの大きさが出ます。</p></li>
+  <li><strong>受け取る端末で、「受け取りますか？」の内容を見て［受け取る］を押す</strong><p>この端末と受け取る中身の件数を見比べられます。お手入れ当番表を家族と共有している端末では、受け取る前に共有を停止します（あとで［共有を再開］で戻せます）。</p></li>
+  <li><strong>終わるまで、2 台ともその画面のまま待つ</strong><p>受け取る端末は「受け取り完了」のあと、案内に沿ってアプリを開き直します（iPhone・iPad では、アプリスイッチャーから手動で終了してから開き直してください）。送る端末には「データの送信が完了しました。」と出ます。</p></li>
+</ol>
+
+<ul>
+  <li>コピーしたあとの変更は、もう一方の端末には反映されません</li>
+  <li>テーマ・言語と、お手入れ当番表の通知時刻などの端末の設定はコピーされません。受け取った端末で設定し直してください</li>
+  <li>プレミアムの購入はコピーされません。同じ Apple ID／Google アカウントの端末なら、<a href="#settings-premium">プレミアム</a>の案内ページの「購入を復元」で戻せます</li>
+  <li>つながらないときや、送れない・受け取れないときは <a href="#troubleshooting-device-transfer">別の端末にコピーで困ったとき</a> をご覧ください</li>
+</ul>
 
 <h3 id="settings-rebuild">データ管理</h3>
 <table>
@@ -5846,7 +5943,8 @@
   <div class="action-row"><strong>購入を復元</strong><span>機種変更後に購入状態を復元</span></div>
   <div class="action-row"><strong>家族と共有</strong><span>共有の管理画面を開く</span></div>
   <div class="action-row"><strong>バックアップ作成タップ</strong><span>Zip作成→共有メニュー</span></div>
-  <div class="action-row"><strong>バックアップ復元タップ</strong><span>ファイル選択→確認→復元→再起動（iOSは手動終了）</span></div>
+  <div class="action-row"><strong>バックアップ復元タップ</strong><span>ファイル選択→中身の確認（件数・作成日）→復元→再起動（iOSは手動終了）</span></div>
+  <div class="action-row"><strong>別の端末にコピー</strong><span>［この端末から送る］／［この端末で受け取る］を選ぶ</span></div>
   <div class="action-row"><strong>再構築タップ</strong><span>確認→全PDFを再パース</span></div>
   <div class="action-row"><strong>モード切替トグル</strong><span>家づくり↔暮らし</span></div>
   <div class="action-row"><strong>テーマ選択</strong><span>セグメントから選択</span></div>
@@ -5941,6 +6039,7 @@
 <ul>
   <li><strong>デモモードがONになっていないか確認</strong>：設定画面でデモモード行を確認。ONのままだと本番データが見えません。OFFに戻してアプリを再起動すると元のデータに戻ります</li>
   <li><strong>バックアップから戻す</strong>：バックアップZipが残っていれば <strong>設定 → バックアップ復元</strong> で戻せます</li>
+  <li><strong>［別の端末にコピー］で受け取ったあと、前のデータが無い</strong>：受け取ると、この端末のデータは送る端末と同じ内容に置き換わります。受け取る前に作ったバックアップZipがあれば <strong>設定 → バックアップ復元</strong> で戻せます</li>
   <li><strong>バックアップも無い場合</strong>：端末内にローカル保管されたデータのみの設計のため、復旧できません。定期バックアップを強く推奨します</li>
 </ul>
 
@@ -5961,8 +6060,20 @@
   <li><strong>停止中に入力した内容が消えた</strong>：仕様です。「共有を停止（この端末のみ）」中の変更は共有されず、再開すると家族の共有データに置き換わります</li>
 </ul>
 
+<h3 id="troubleshooting-device-transfer">別の端末にコピーで困ったとき</h3>
+<ul>
+  <li><strong>「つながりません」と出る</strong>：同じWi-Fiでも、つながらないことがあります。ゲスト用など、端末どうしの通信を止めているWi-Fiでは使えません。家のルーターのWi-Fiにつないでください。iPhone・iPadでは、端末の設定の［プライバシーとセキュリティ］→［ローカルネットワーク］で、このアプリを許可してください</li>
+  <li><strong>「このQRコードは使えなくなりました」と出る</strong>：受け取る端末で［新しいQRコードを表示］を押して、読み取り直してください</li>
+  <li><strong>「カメラを使えません」と出る</strong>：端末の設定で、このアプリのカメラへのアクセスを許可してください</li>
+  <li><strong>受け取る端末に「この端末がWi-Fiにつながっていないため、受け取れません。」と出る</strong>：受け取る端末をWi-Fiにつないでから、もう一度お試しください</li>
+  <li><strong>「この端末の空き容量が少ないため、受け取れません。」と出る</strong>：受け取る端末では、送る量のおよそ 2 倍の空きが要ります。表示された大きさの空きを作ってから、もう一度お試しください</li>
+  <li><strong>アプリが古い・新しいため送れない／受け取れない</strong>：2 台とも、アプリを最新版にアップデートしてください</li>
+  <li><strong>「送るファイルの数が多いため、送れません。」と出る</strong>：［バックアップ作成］と［バックアップ復元］で移してください（<a href="#settings-backup">バックアップ</a>）</li>
+  <li><strong>送る端末に「確認してください」と出る</strong>：データは送り終えましたが、受け取る端末から完了の知らせが届かなかったときの案内です。受け取りが完了したかを、受け取る端末の画面で確認してください</li>
+</ul>
+
 <h2 id="privacy">プライバシー</h2>
-<p>取り込んだPDF・解析結果・打ち合わせ連絡帳（確認事項・メモ・写真・囲んだ画像）・図面自由帳の書き込み・ホームの並び・でんき通信簿のデータは、端末内に保管され、外部に送信されることはありません。議題の PDF や囲んだ画像は、自分で保存・共有したときだけ端末の外に出ます。ただし、次の機能を自分で使うときは、その機能に必要な情報がサーバー（Google Firebase）へ送信されます。</p>
+<p>取り込んだPDF・解析結果・打ち合わせ連絡帳（確認事項・メモ・写真・囲んだ画像）・図面自由帳の書き込み・ホームの並び・でんき通信簿のデータは、端末内に保管され、外部に送信されることはありません。書き出し・共有・別の端末へのコピーなど、自分で操作したときだけ端末の外に出ます。ただし、次の機能を自分で使うときは、その機能に必要な情報がサーバー（Google Firebase）へ送信されます。</p>
 <ul>
   <li><strong>でんき通信簿の「<a href="#electricity-class">クラス</a>」に提出するとき</strong>：提出する月の電気の数字、家の条件（断熱地域・延床・太陽光の容量・売電単価。それぞれ送らないことも選べます）、歴代ベスト。最後に提出してから約 1 年で自動的に消えます（<a href="#electricity-class-data">送る数字と保存期間</a>）</li>
   <li><strong>お手入れ当番表の「<a href="#maintenance-family">家族と共有</a>」を使うとき</strong>：お手入れ当番表のデータや家族内の表示名など、共有と通知に必要な情報</li>
